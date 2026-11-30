@@ -3,9 +3,48 @@
   "source": "UK FCDO (gov.uk Content API)",
   "source_url": "https://www.gov.uk/foreign-travel-advice",
   "license": "Open Government Licence v3.0 (Crown copyright)",
-  "generated_at": "2026-11-30T14:34:53.885719+00:00",
+  "generated_at": "2026-11-30T15:04:49.703650+00:00",
   "count": 226,
   "data": [
+    {
+      "name": "Ethiopia",
+      "slug": "ethiopia",
+      "alert_status_raw": [
+        "avoid_all_travel_to_parts",
+        "avoid_all_but_essential_travel_to_parts"
+      ],
+      "advisory_level": 3,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Ethiopia. Includes safety and security, insurance, entry requirements and legal differences. ​​ ",
+      "public_updated_at": "2026-11-30T14:39:48+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/ethiopia"
+    },
+    {
+      "name": "Israel",
+      "slug": "israel",
+      "alert_status_raw": [
+        "avoid_all_travel_to_parts",
+        "avoid_all_but_essential_travel_to_parts"
+      ],
+      "advisory_level": 3,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Israel and Palestine. Includes safety and security, insurance, entry requirements and legal differences (Warnings and Insurance). ",
+      "public_updated_at": "2026-11-30T14:37:39+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/israel"
+    },
+    {
+      "name": "Palestine",
+      "slug": "palestine",
+      "alert_status_raw": [
+        "avoid_all_travel_to_parts",
+        "avoid_all_but_essential_travel_to_parts"
+      ],
+      "advisory_level": 3,
+      "risk_score": null,
+      "summary": "",
+      "public_updated_at": "2026-11-30T14:37:12+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/palestine"
+    },
     {
       "name": "Estonia",
       "slug": "estonia",
@@ -174,19 +213,6 @@
       "web_url": "https://www.gov.uk/foreign-travel-advice/mexico"
     },
     {
-      "name": "Ethiopia",
-      "slug": "ethiopia",
-      "alert_status_raw": [
-        "avoid_all_travel_to_parts",
-        "avoid_all_but_essential_travel_to_parts"
-      ],
-      "advisory_level": 3,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Ethiopia. Includes safety and security, insurance, entry requirements and legal differences. ​​ ",
-      "public_updated_at": "2026-11-23T15:19:06+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/ethiopia"
-    },
-    {
       "name": "Colombia",
       "slug": "colombia",
       "alert_status_raw": [
@@ -328,19 +354,6 @@
       "web_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
     },
     {
-      "name": "Palestine",
-      "slug": "palestine",
-      "alert_status_raw": [
-        "avoid_all_travel_to_parts",
-        "avoid_all_but_essential_travel_to_parts"
-      ],
-      "advisory_level": 3,
-      "risk_score": null,
-      "summary": "",
-      "public_updated_at": "2026-11-18T16:32:19+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/palestine"
-    },
-    {
       "name": "Qatar",
       "slug": "qatar",
       "alert_status_raw": [],
@@ -359,19 +372,6 @@
       "summary": "FCDO travel advice for Oman. Includes safety and security, insurance, entry requirements and legal differences.",
       "public_updated_at": "2026-11-18T16:31:54+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/oman"
-    },
-    {
-      "name": "Israel",
-      "slug": "israel",
-      "alert_status_raw": [
-        "avoid_all_travel_to_parts",
-        "avoid_all_but_essential_travel_to_parts"
-      ],
-      "advisory_level": 3,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Israel and Palestine. Includes safety and security, insurance, entry requirements and legal differences (Warnings and Insurance). ",
-      "public_updated_at": "2026-11-18T16:31:51+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/israel"
     },
     {
       "name": "Kuwait",
