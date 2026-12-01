@@ -3,8 +3,8 @@
   "source": "Global Affairs Canada (GAC) Travel Advice and Advisories",
   "source_url": "https://travel.gc.ca/travelling/advisories",
   "license": "Open Government Licence - Canada",
-  "source_generated_at": "2026-12-01 11:20:32",
-  "generated_at": "2026-12-01T16:34:11.492694+00:00",
+  "source_generated_at": "2026-12-01 12:00:16",
+  "generated_at": "2026-12-01T17:04:12.695933+00:00",
   "count": 229,
   "data": [
     {
@@ -1550,11 +1550,11 @@
     {
       "iso_code": "OM",
       "name": "Oman",
-      "advisory_level": 3,
+      "advisory_level": 2,
       "risk_score": null,
-      "advisory_text": "Avoid non-essential travel",
-      "has_regional_advisory": false,
-      "last_updated": "2026-12-01 05:46:03",
+      "advisory_text": "Exercise a high degree of caution (with regional advisories)",
+      "has_regional_advisory": true,
+      "last_updated": "2026-12-01 11:40:25",
       "web_url": "https://travel.gc.ca/destinations/oman"
     },
     {
