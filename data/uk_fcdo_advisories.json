@@ -3,9 +3,19 @@
   "source": "UK FCDO (gov.uk Content API)",
   "source_url": "https://www.gov.uk/foreign-travel-advice",
   "license": "Open Government Licence v3.0 (Crown copyright)",
-  "generated_at": "2026-12-02T15:34:52.519661+00:00",
+  "generated_at": "2026-12-02T16:06:36.165917+00:00",
   "count": 226,
   "data": [
+    {
+      "name": "Trinidad and Tobago",
+      "slug": "trinidad-and-tobago",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Trinidad and Tobago. Includes safety and security, insurance, entry requirements and legal differences. ",
+      "public_updated_at": "2026-12-02T15:35:41+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/trinidad-and-tobago"
+    },
     {
       "name": "China",
       "slug": "china",
@@ -1086,16 +1096,6 @@
       "summary": "FCDO travel advice for Liberia. Includes safety and security, insurance, entry requirements and legal differences.",
       "public_updated_at": "2026-11-11T16:56:17+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/liberia"
-    },
-    {
-      "name": "Trinidad and Tobago",
-      "slug": "trinidad-and-tobago",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Trinidad and Tobago. Includes safety and security, insurance, entry requirements and legal differences. ",
-      "public_updated_at": "2026-11-11T16:31:16+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/trinidad-and-tobago"
     },
     {
       "name": "Nigeria",
