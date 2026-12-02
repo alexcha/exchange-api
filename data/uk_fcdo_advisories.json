@@ -3,9 +3,19 @@
   "source": "UK FCDO (gov.uk Content API)",
   "source_url": "https://www.gov.uk/foreign-travel-advice",
   "license": "Open Government Licence v3.0 (Crown copyright)",
-  "generated_at": "2026-12-02T12:35:01.062640+00:00",
+  "generated_at": "2026-12-02T13:05:02.266504+00:00",
   "count": 226,
   "data": [
+    {
+      "name": "China",
+      "slug": "china",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for China. Includes safety and security, insurance, entry requirements and legal differences.",
+      "public_updated_at": "2026-12-02T12:39:29+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/china"
+    },
     {
       "name": "Bolivia",
       "slug": "bolivia",
@@ -2201,16 +2211,6 @@
       "summary": "FCDO travel advice for Equatorial Guinea. Includes safety and security, insurance, entry requirements and legal differences. ",
       "public_updated_at": "2026-01-08T10:25:07+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/equatorial-guinea"
-    },
-    {
-      "name": "China",
-      "slug": "china",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for China. Includes safety and security, insurance, entry requirements and legal differences.",
-      "public_updated_at": "2026-08-27T23:02:55+01:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/china"
     },
     {
       "name": "Brunei",
