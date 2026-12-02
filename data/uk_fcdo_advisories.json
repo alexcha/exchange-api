@@ -3,9 +3,131 @@
   "source": "UK FCDO (gov.uk Content API)",
   "source_url": "https://www.gov.uk/foreign-travel-advice",
   "license": "Open Government Licence v3.0 (Crown copyright)",
-  "generated_at": "2026-12-02T16:06:36.165917+00:00",
+  "generated_at": "2026-12-02T16:48:48.639685+00:00",
   "count": 226,
   "data": [
+    {
+      "name": "Papua New Guinea",
+      "slug": "papua-new-guinea",
+      "alert_status_raw": [
+        "avoid_all_but_essential_travel_to_parts"
+      ],
+      "advisory_level": 2,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Papua New Guinea. Includes safety and security, insurance, entry requirements and legal differences.",
+      "public_updated_at": "2026-12-02T16:41:01+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/papua-new-guinea"
+    },
+    {
+      "name": "Fiji",
+      "slug": "fiji",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Fiji. Includes safety and security, insurance, entry requirements and legal differences. ",
+      "public_updated_at": "2026-12-02T16:39:58+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/fiji"
+    },
+    {
+      "name": "Solomon Islands",
+      "slug": "solomon-islands",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for the Solomon Islands. Includes safety and security, insurance, entry requirements and legal differences. ",
+      "public_updated_at": "2026-12-02T16:38:56+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/solomon-islands"
+    },
+    {
+      "name": "Vanuatu",
+      "slug": "vanuatu",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Vanuatu. Includes safety and security, insurance, entry requirements and legal differences. ",
+      "public_updated_at": "2026-12-02T16:37:41+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/vanuatu"
+    },
+    {
+      "name": "Tonga",
+      "slug": "tonga",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Tonga. Includes safety and security, insurance, entry requirements and legal differences.",
+      "public_updated_at": "2026-12-02T16:36:59+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/tonga"
+    },
+    {
+      "name": "Marshall Islands",
+      "slug": "marshall-islands",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for the Marshall Islands. Includes safety and security, insurance, entry requirements and legal differences.",
+      "public_updated_at": "2026-12-02T16:35:02+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/marshall-islands"
+    },
+    {
+      "name": "Federated States of Micronesia",
+      "slug": "federated-states-of-micronesia",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for the Federated States of Micronesia. Includes safety and security, insurance, entry requirements and legal differences. ",
+      "public_updated_at": "2026-12-02T16:19:54+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/federated-states-of-micronesia"
+    },
+    {
+      "name": "Samoa",
+      "slug": "samoa",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Samoa. Includes safety and security, insurance, entry requirements and legal differences.  ",
+      "public_updated_at": "2026-12-02T16:17:28+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/samoa"
+    },
+    {
+      "name": "Palau",
+      "slug": "palau",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Palau. Includes safety and security, insurance, entry requirements and legal differences.  ",
+      "public_updated_at": "2026-12-02T16:17:18+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/palau"
+    },
+    {
+      "name": "Kiribati",
+      "slug": "kiribati",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Kiribati. Includes safety and security, insurance, entry requirements and legal differences. ",
+      "public_updated_at": "2026-12-02T16:17:10+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/kiribati"
+    },
+    {
+      "name": "Tuvalu",
+      "slug": "tuvalu",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Tuvalu. Includes safety and security, insurance, entry requirements and legal differences.  \r\n",
+      "public_updated_at": "2026-12-02T16:17:01+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/tuvalu"
+    },
+    {
+      "name": "Naoero",
+      "slug": "naoero",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Naoero. Includes safety and security, insurance, entry requirements and legal differences.",
+      "public_updated_at": "2026-12-02T16:16:51+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/naoero"
+    },
     {
       "name": "Trinidad and Tobago",
       "slug": "trinidad-and-tobago",
@@ -39,116 +161,6 @@
       "web_url": "https://www.gov.uk/foreign-travel-advice/bolivia"
     },
     {
-      "name": "Naoero",
-      "slug": "naoero",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Naoero. Includes safety and security, insurance, entry requirements and legal differences.",
-      "public_updated_at": "2026-03-19T14:03:07+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/naoero"
-    },
-    {
-      "name": "Tuvalu",
-      "slug": "tuvalu",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Tuvalu. Includes safety and security, insurance, entry requirements and legal differences.  \r\n",
-      "public_updated_at": "2026-03-19T14:07:18+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/tuvalu"
-    },
-    {
-      "name": "Kiribati",
-      "slug": "kiribati",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Kiribati. Includes safety and security, insurance, entry requirements and legal differences. ",
-      "public_updated_at": "2026-03-19T14:02:38+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/kiribati"
-    },
-    {
-      "name": "Palau",
-      "slug": "palau",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Palau. Includes safety and security, insurance, entry requirements and legal differences.  ",
-      "public_updated_at": "2025-12-10T13:25:21+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/palau"
-    },
-    {
-      "name": "Samoa",
-      "slug": "samoa",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Samoa. Includes safety and security, insurance, entry requirements and legal differences.  ",
-      "public_updated_at": "2026-03-19T14:02:53+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/samoa"
-    },
-    {
-      "name": "Federated States of Micronesia",
-      "slug": "federated-states-of-micronesia",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for the Federated States of Micronesia. Includes safety and security, insurance, entry requirements and legal differences. ",
-      "public_updated_at": "2026-03-19T14:07:21+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/federated-states-of-micronesia"
-    },
-    {
-      "name": "Marshall Islands",
-      "slug": "marshall-islands",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for the Marshall Islands. Includes safety and security, insurance, entry requirements and legal differences.",
-      "public_updated_at": "2026-03-19T14:02:32+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/marshall-islands"
-    },
-    {
-      "name": "Tonga",
-      "slug": "tonga",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Tonga. Includes safety and security, insurance, entry requirements and legal differences.",
-      "public_updated_at": "2026-03-19T14:02:58+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/tonga"
-    },
-    {
-      "name": "Vanuatu",
-      "slug": "vanuatu",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Vanuatu. Includes safety and security, insurance, entry requirements and legal differences. ",
-      "public_updated_at": "2026-03-19T14:02:48+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/vanuatu"
-    },
-    {
-      "name": "Solomon Islands",
-      "slug": "solomon-islands",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for the Solomon Islands. Includes safety and security, insurance, entry requirements and legal differences. ",
-      "public_updated_at": "2026-10-12T12:44:41+01:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/solomon-islands"
-    },
-    {
-      "name": "Fiji",
-      "slug": "fiji",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Fiji. Includes safety and security, insurance, entry requirements and legal differences. ",
-      "public_updated_at": "2026-08-10T14:48:05+01:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/fiji"
-    },
-    {
       "name": "Belize",
       "slug": "belize",
       "alert_status_raw": [],
@@ -157,18 +169,6 @@
       "summary": "FCDO travel advice for Belize. Includes safety and security, insurance, entry requirements and legal differences.",
       "public_updated_at": "2026-12-02T11:42:26+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/belize"
-    },
-    {
-      "name": "Papua New Guinea",
-      "slug": "papua-new-guinea",
-      "alert_status_raw": [
-        "avoid_all_but_essential_travel_to_parts"
-      ],
-      "advisory_level": 2,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Papua New Guinea. Includes safety and security, insurance, entry requirements and legal differences.",
-      "public_updated_at": "2026-08-17T15:35:08+01:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/papua-new-guinea"
     },
     {
       "name": "The Gambia",
