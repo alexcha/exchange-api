@@ -3,9 +3,39 @@
   "source": "UK FCDO (gov.uk Content API)",
   "source_url": "https://www.gov.uk/foreign-travel-advice",
   "license": "Open Government Licence v3.0 (Crown copyright)",
-  "generated_at": "2026-12-02T11:04:57.441660+00:00",
+  "generated_at": "2026-12-02T11:35:00.978537+00:00",
   "count": 226,
   "data": [
+    {
+      "name": "The Gambia",
+      "slug": "the-gambia",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for The Gambia. Includes safety and security, insurance, entry requirements and legal differences.",
+      "public_updated_at": "2026-12-02T11:26:03+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/the-gambia"
+    },
+    {
+      "name": "Belize",
+      "slug": "belize",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Belize. Includes safety and security, insurance, entry requirements and legal differences.",
+      "public_updated_at": "2026-11-05T16:48:48+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/belize"
+    },
+    {
+      "name": "Finland",
+      "slug": "finland",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Finland. Includes safety and security, insurance, entry requirements and legal differences.\r\n\r\n\r\n\r\n\r\n",
+      "public_updated_at": "2026-12-02T11:08:12+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/finland"
+    },
     {
       "name": "Lithuania",
       "slug": "lithuania",
@@ -25,16 +55,6 @@
       "summary": "FCDO travel advice for Latvia. Includes safety and security, insurance, entry requirements and legal differences.  \r\n\r\n",
       "public_updated_at": "2026-12-02T10:42:36+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/latvia"
-    },
-    {
-      "name": "Finland",
-      "slug": "finland",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Finland. Includes safety and security, insurance, entry requirements and legal differences.\r\n\r\n\r\n\r\n\r\n",
-      "public_updated_at": "2026-12-01T11:35:47+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/finland"
     },
     {
       "name": "The Bahamas",
@@ -934,16 +954,6 @@
       "web_url": "https://www.gov.uk/foreign-travel-advice/liberia"
     },
     {
-      "name": "The Gambia",
-      "slug": "the-gambia",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for The Gambia. Includes safety and security, insurance, entry requirements and legal differences.",
-      "public_updated_at": "2026-11-11T16:50:01+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/the-gambia"
-    },
-    {
       "name": "Trinidad and Tobago",
       "slug": "trinidad-and-tobago",
       "alert_status_raw": [],
@@ -1056,16 +1066,6 @@
       "summary": "FCDO travel advice for Uganda. Includes safety and security, insurance, entry requirements and legal differences. ",
       "public_updated_at": "2026-11-06T10:16:14+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/uganda"
-    },
-    {
-      "name": "Belize",
-      "slug": "belize",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Belize. Includes safety and security, insurance, entry requirements and legal differences.",
-      "public_updated_at": "2026-11-05T16:48:48+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/belize"
     },
     {
       "name": "Nicaragua",
