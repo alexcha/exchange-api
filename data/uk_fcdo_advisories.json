@@ -3,9 +3,19 @@
   "source": "UK FCDO (gov.uk Content API)",
   "source_url": "https://www.gov.uk/foreign-travel-advice",
   "license": "Open Government Licence v3.0 (Crown copyright)",
-  "generated_at": "2026-12-03T05:34:53.441464+00:00",
+  "generated_at": "2026-12-03T06:04:45.516983+00:00",
   "count": 226,
   "data": [
+    {
+      "name": "Indonesia",
+      "slug": "indonesia",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Indonesia. Includes safety and security, insurance, entry requirements and legal differences.",
+      "public_updated_at": "2026-12-03T05:55:56+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/indonesia"
+    },
     {
       "name": "Papua New Guinea",
       "slug": "papua-new-guinea",
@@ -2033,16 +2043,6 @@
       "summary": "FCDO travel advice for the British Antarctic Territory. Includes safety and security, insurance, entry requirements and legal differences.",
       "public_updated_at": "2025-04-10T16:27:54+01:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/antarctica-british-antarctic-territory"
-    },
-    {
-      "name": "Indonesia",
-      "slug": "indonesia",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Indonesia. Includes safety and security, insurance, entry requirements and legal differences.",
-      "public_updated_at": "2026-09-18T11:54:47+01:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/indonesia"
     },
     {
       "name": "Falkland Islands (British Overseas Territory)",
