@@ -3,9 +3,42 @@
   "source": "UK FCDO (gov.uk Content API)",
   "source_url": "https://www.gov.uk/foreign-travel-advice",
   "license": "Open Government Licence v3.0 (Crown copyright)",
-  "generated_at": "2026-12-04T14:04:48.043838+00:00",
+  "generated_at": "2026-12-04T14:34:54.952157+00:00",
   "count": 226,
   "data": [
+    {
+      "name": "Egypt",
+      "slug": "egypt",
+      "alert_status_raw": [
+        "avoid_all_travel_to_parts",
+        "avoid_all_but_essential_travel_to_parts"
+      ],
+      "advisory_level": 3,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Egypt. Includes safety and security, insurance, entry requirements and legal differences.  ",
+      "public_updated_at": "2026-12-04T14:25:02+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/egypt"
+    },
+    {
+      "name": "Nepal",
+      "slug": "nepal",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Nepal. Includes safety and security, insurance, entry requirements and legal differences.  ",
+      "public_updated_at": "2026-10-01T13:09:36+01:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/nepal"
+    },
+    {
+      "name": "China",
+      "slug": "china",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for China. Includes safety and security, insurance, entry requirements and legal differences.",
+      "public_updated_at": "2026-12-02T12:39:29+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/china"
+    },
     {
       "name": "Chile",
       "slug": "chile",
@@ -182,16 +215,6 @@
       "summary": "FCDO travel advice for Trinidad and Tobago. Includes safety and security, insurance, entry requirements and legal differences. ",
       "public_updated_at": "2026-12-02T15:35:41+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/trinidad-and-tobago"
-    },
-    {
-      "name": "China",
-      "slug": "china",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for China. Includes safety and security, insurance, entry requirements and legal differences.",
-      "public_updated_at": "2026-12-02T12:39:29+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/china"
     },
     {
       "name": "Bolivia",
@@ -969,19 +992,6 @@
       "web_url": "https://www.gov.uk/foreign-travel-advice/kuwait"
     },
     {
-      "name": "Egypt",
-      "slug": "egypt",
-      "alert_status_raw": [
-        "avoid_all_travel_to_parts",
-        "avoid_all_but_essential_travel_to_parts"
-      ],
-      "advisory_level": 3,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Egypt. Includes safety and security, insurance, entry requirements and legal differences.  ",
-      "public_updated_at": "2026-10-27T16:03:56+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/egypt"
-    },
-    {
       "name": "Iraq",
       "slug": "iraq",
       "alert_status_raw": [
@@ -1192,16 +1202,6 @@
       "summary": "FCDO travel advice for Cameroon. Includes safety and security, insurance, entry requirements and legal differences. ",
       "public_updated_at": "2026-11-06T16:22:46+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/cameroon"
-    },
-    {
-      "name": "Nepal",
-      "slug": "nepal",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Nepal. Includes safety and security, insurance, entry requirements and legal differences.  ",
-      "public_updated_at": "2026-10-01T13:09:36+01:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/nepal"
     },
     {
       "name": "Botswana",
