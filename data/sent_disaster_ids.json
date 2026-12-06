@@ -460,11 +460,6 @@
       "fingerprint": "8d02532f5d86040f3c2cbcd52fafeb8b2422e27ca5fe710642a2e6452e81d66e",
       "recorded_at": "2026-10-30T11:06:27Z"
     },
-    "EQ1572876": {
-      "last_updated": "2026-10-21T04:23:28",
-      "fingerprint": "42a691b88b95627f3d25fae194181b70b4582f8c3145de27cc9da30bb36d2e98",
-      "recorded_at": "2026-10-22T13:36:04Z"
-    },
     "EQ1572908": {
       "last_updated": "2026-10-21T07:44:16",
       "fingerprint": "4c449879f0b2f49c88f25f0bc55bd986527ca5af2009c54a91a391c825fc549c",
@@ -530,11 +525,6 @@
       "fingerprint": "27c36ce82164b4c6c70bb778bdc0c6a5f4b296e0cb86dac200ce83f25800dee1",
       "recorded_at": "2026-10-27T09:41:53Z"
     },
-    "EQ1572947": {
-      "last_updated": "2026-10-21T14:56:27",
-      "fingerprint": "cec861dc481f4e9ee7d80ce589aacb4068bf3630e0a45a759cad70d3ee7659ee",
-      "recorded_at": "2026-10-22T13:36:04Z"
-    },
     "WF1033017": {
       "last_updated": "2026-10-25T00:00:00",
       "fingerprint": "e0514f1bc8dc2d2e925f4c06515ff97c2c14238d0f82a54d4350457185f03a54",
@@ -555,20 +545,10 @@
       "fingerprint": "921b0c5863c4d771ccc812024c62b4f096beac944d036ae9b70e890373066d18",
       "recorded_at": "2026-10-22T14:36:23Z"
     },
-    "EQ1572939": {
-      "last_updated": "2026-10-21T14:40:50",
-      "fingerprint": "1385e4077359bf9cb6bff04c42c65420a6c38debe027c1569a224ac51485b108",
-      "recorded_at": "2026-10-22T13:36:04Z"
-    },
     "EQ1572978": {
       "last_updated": "2026-10-21T17:19:33",
       "fingerprint": "c1de25b61ba9e4b8f742542d637a29b8dbbdbded4975097475ba4518c9e2014f",
       "recorded_at": "2026-10-22T14:06:26Z"
-    },
-    "EQ1572986": {
-      "last_updated": "2026-10-21T19:06:06",
-      "fingerprint": "f7fd222e5aaca83211f3cb6908f316321879406fa001109aaa06a53ea6e99e7a",
-      "recorded_at": "2026-10-22T13:36:04Z"
     },
     "EQ1572984": {
       "last_updated": "2026-10-21T18:41:04",
@@ -9397,8 +9377,8 @@
     },
     "WF1034205": {
       "last_updated": "2026-12-05T00:00:00",
-      "fingerprint": "a0e0669a964ea07990946db436eba2011c0cc64960787c1bc882a2280c165faa",
-      "recorded_at": "2026-12-06T13:05:44Z"
+      "fingerprint": "716b44f9e934f8f0545349c9fd81b065d29cb3f4c01ff96138be32b00ac6b62a",
+      "recorded_at": "2026-12-06T14:05:04Z"
     },
     "WF1034208": {
       "last_updated": "2026-12-06T00:00:00",
@@ -9477,8 +9457,8 @@
     },
     "TC1001354": {
       "last_updated": "2026-12-05T00:00:00",
-      "fingerprint": "42d7027b3bc00ef6bc8612a98385422066c0cc350b4913ede7f829ee3a3a865a",
-      "recorded_at": "2026-12-06T13:35:33Z"
+      "fingerprint": "2405e5fecce429858b1fec92c01b51299591b66c3e97f8cee74268baa7a320c7",
+      "recorded_at": "2026-12-06T14:05:04Z"
     },
     "EQ1580774": {
       "last_updated": "2026-12-03T16:03:11",
@@ -9572,8 +9552,8 @@
     },
     "WF1034226": {
       "last_updated": "2026-12-06T00:00:00",
-      "fingerprint": "f2e8188e22638a1c870b328152a7dfb8a8cd9bc3b1abf0111c388f668d8338f1",
-      "recorded_at": "2026-12-06T12:35:31Z"
+      "fingerprint": "851b51616d5b977b1eb35453cff4ca799ecb882f1d56f76ca1b26aca2977fbf4",
+      "recorded_at": "2026-12-06T14:05:04Z"
     },
     "WF1034227": {
       "last_updated": "2026-12-03T00:00:00",
@@ -9597,8 +9577,8 @@
     },
     "TC1001353": {
       "last_updated": "2026-12-06T12:00:00",
-      "fingerprint": "ed8df3cc8542bb1bae1f4c6d1412a70637c9e5184a93908cb590954c6c6c58b0",
-      "recorded_at": "2026-12-06T13:35:33Z"
+      "fingerprint": "c60aff41614ef03a074ad247a5413d45d5f931460c97cfea257e2589229045a6",
+      "recorded_at": "2026-12-06T14:05:04Z"
     },
     "FL1104311": {
       "last_updated": "2026-12-03T01:00:00",
@@ -9852,8 +9832,8 @@
     },
     "WF1034254": {
       "last_updated": "2026-12-06T00:00:00",
-      "fingerprint": "b2c2028b591a17c96a0b72eb25adec1017b7dc3fe1a05be2ac1df54a158fa70c",
-      "recorded_at": "2026-12-06T12:35:31Z"
+      "fingerprint": "29c8ccbb23f0ee6ddd0c7cbf0bd417b58f249c92424dc2bdba379e20833390b6",
+      "recorded_at": "2026-12-06T14:05:04Z"
     },
     "EQ1581228": {
       "last_updated": "2026-12-05T20:28:38",
