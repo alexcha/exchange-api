@@ -3,9 +3,21 @@
   "source": "UK FCDO (gov.uk Content API)",
   "source_url": "https://www.gov.uk/foreign-travel-advice",
   "license": "Open Government Licence v3.0 (Crown copyright)",
-  "generated_at": "2026-12-06T00:34:52.257397+00:00",
+  "generated_at": "2026-12-06T01:04:53.235139+00:00",
   "count": 226,
   "data": [
+    {
+      "name": "Guatemala",
+      "slug": "guatemala",
+      "alert_status_raw": [
+        "avoid_all_but_essential_travel_to_parts"
+      ],
+      "advisory_level": 2,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Guatemala. Includes safety and security, insurance, entry requirements and legal differences.",
+      "public_updated_at": "2026-12-06T00:34:01+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/guatemala"
+    },
     {
       "name": "Australia",
       "slug": "australia",
@@ -1107,18 +1119,6 @@
       "summary": "FCDO travel advice for Brazil. Includes safety and security, insurance, entry requirements and legal differences. ",
       "public_updated_at": "2026-11-17T13:27:42+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/brazil"
-    },
-    {
-      "name": "Guatemala",
-      "slug": "guatemala",
-      "alert_status_raw": [
-        "avoid_all_but_essential_travel_to_parts"
-      ],
-      "advisory_level": 2,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Guatemala. Includes safety and security, insurance, entry requirements and legal differences.",
-      "public_updated_at": "2026-12-06T00:34:01+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/guatemala"
     },
     {
       "name": "Madagascar",
