@@ -3,8 +3,8 @@
   "source": "Global Affairs Canada (GAC) Travel Advice and Advisories",
   "source_url": "https://travel.gc.ca/travelling/advisories",
   "license": "Open Government Licence - Canada",
-  "source_generated_at": "2026-12-07 11:20:18",
-  "generated_at": "2026-12-07T16:34:07.664579+00:00",
+  "source_generated_at": "2026-12-07 11:40:17",
+  "generated_at": "2026-12-07T17:04:14.122528+00:00",
   "count": 229,
   "data": [
     {
@@ -442,9 +442,9 @@
       "name": "China",
       "advisory_level": 2,
       "risk_score": null,
-      "advisory_text": "Exercise a high degree of caution (with regional advisories)",
-      "has_regional_advisory": true,
-      "last_updated": "2026-11-24 07:20:33",
+      "advisory_text": "Exercise a high degree of caution",
+      "has_regional_advisory": false,
+      "last_updated": "2026-12-07 11:27:00",
       "web_url": "https://travel.gc.ca/destinations/china"
     },
     {
