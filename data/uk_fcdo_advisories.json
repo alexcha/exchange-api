@@ -3,9 +3,43 @@
   "source": "UK FCDO (gov.uk Content API)",
   "source_url": "https://www.gov.uk/foreign-travel-advice",
   "license": "Open Government Licence v3.0 (Crown copyright)",
-  "generated_at": "2026-12-08T09:04:47.831047+00:00",
+  "generated_at": "2026-12-08T09:34:47.877591+00:00",
   "count": 226,
   "data": [
+    {
+      "name": "The Gambia",
+      "slug": "the-gambia",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for The Gambia. Includes safety and security, insurance, entry requirements and legal differences.",
+      "public_updated_at": "2026-12-08T09:23:40+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/the-gambia"
+    },
+    {
+      "name": "Ghana",
+      "slug": "ghana",
+      "alert_status_raw": [
+        "avoid_all_but_essential_travel_to_parts"
+      ],
+      "advisory_level": 2,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Ghana. Includes safety and security, insurance, entry requirements and legal differences. ",
+      "public_updated_at": "2026-11-04T17:07:08+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/ghana"
+    },
+    {
+      "name": "Peru",
+      "slug": "peru",
+      "alert_status_raw": [
+        "avoid_all_but_essential_travel_to_parts"
+      ],
+      "advisory_level": 2,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Peru. Includes safety and security, insurance, entry requirements and legal differences. ",
+      "public_updated_at": "2026-11-26T10:26:20+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/peru"
+    },
     {
       "name": "St Helena, Ascension and Tristan da Cunha",
       "slug": "st-helena-ascension-and-tristan-da-cunha",
@@ -282,16 +316,6 @@
       "summary": "FCDO travel advice for Belize. Includes safety and security, insurance, entry requirements and legal differences.",
       "public_updated_at": "2026-12-02T11:42:26+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/belize"
-    },
-    {
-      "name": "The Gambia",
-      "slug": "the-gambia",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for The Gambia. Includes safety and security, insurance, entry requirements and legal differences.",
-      "public_updated_at": "2026-12-02T11:26:03+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/the-gambia"
     },
     {
       "name": "Finland",
@@ -844,18 +868,6 @@
       "web_url": "https://www.gov.uk/foreign-travel-advice/malawi"
     },
     {
-      "name": "Peru",
-      "slug": "peru",
-      "alert_status_raw": [
-        "avoid_all_but_essential_travel_to_parts"
-      ],
-      "advisory_level": 2,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Peru. Includes safety and security, insurance, entry requirements and legal differences. ",
-      "public_updated_at": "2026-11-26T10:26:20+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/peru"
-    },
-    {
       "name": "Comoros",
       "slug": "comoros",
       "alert_status_raw": [],
@@ -1295,18 +1307,6 @@
       "summary": "FCDO travel advice for South Africa. Includes safety and security, insurance, entry requirements and legal differences.  ",
       "public_updated_at": "2026-11-05T11:07:46+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/south-africa"
-    },
-    {
-      "name": "Ghana",
-      "slug": "ghana",
-      "alert_status_raw": [
-        "avoid_all_but_essential_travel_to_parts"
-      ],
-      "advisory_level": 2,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Ghana. Includes safety and security, insurance, entry requirements and legal differences. ",
-      "public_updated_at": "2026-11-04T17:07:08+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/ghana"
     },
     {
       "name": "Benin",
