@@ -3,9 +3,19 @@
   "source": "UK FCDO (gov.uk Content API)",
   "source_url": "https://www.gov.uk/foreign-travel-advice",
   "license": "Open Government Licence v3.0 (Crown copyright)",
-  "generated_at": "2026-12-09T10:04:53.649492+00:00",
+  "generated_at": "2026-12-09T10:34:54.792667+00:00",
   "count": 226,
   "data": [
+    {
+      "name": "South Korea",
+      "slug": "south-korea",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for South Korea. Includes safety and security, insurance, entry requirements and legal differences. ",
+      "public_updated_at": "2026-12-09T10:33:38+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/south-korea"
+    },
     {
       "name": "Maldives",
       "slug": "maldives",
@@ -1532,16 +1542,6 @@
       "summary": "FCDO travel advice for Mauritania. Includes safety and security, insurance, entry requirements and legal differences.",
       "public_updated_at": "2026-10-19T20:07:15+01:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/mauritania"
-    },
-    {
-      "name": "South Korea",
-      "slug": "south-korea",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for South Korea. Includes safety and security, insurance, entry requirements and legal differences. ",
-      "public_updated_at": "2026-05-14T11:06:39+01:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/south-korea"
     },
     {
       "name": "Senegal",
