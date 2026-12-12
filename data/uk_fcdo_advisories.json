@@ -3,9 +3,21 @@
   "source": "UK FCDO (gov.uk Content API)",
   "source_url": "https://www.gov.uk/foreign-travel-advice",
   "license": "Open Government Licence v3.0 (Crown copyright)",
-  "generated_at": "2026-12-12T17:05:01.533009+00:00",
+  "generated_at": "2026-12-12T17:34:51.553632+00:00",
   "count": 226,
   "data": [
+    {
+      "name": "Georgia",
+      "slug": "georgia",
+      "alert_status_raw": [
+        "avoid_all_travel_to_parts"
+      ],
+      "advisory_level": 3,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Georgia. Includes safety and security, insurance, entry requirements and legal differences. ",
+      "public_updated_at": "2026-12-12T17:18:00+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/georgia"
+    },
     {
       "name": "Serbia",
       "slug": "serbia",
@@ -486,18 +498,6 @@
       "summary": "FCDO travel advice for Bonaire, Sint Eustatius and Saba. Includes safety and security, insurance, entry requirements and legal differences. ",
       "public_updated_at": "2025-12-10T13:10:48+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/bonaire-sint-eustatius-saba"
-    },
-    {
-      "name": "Georgia",
-      "slug": "georgia",
-      "alert_status_raw": [
-        "avoid_all_travel_to_parts"
-      ],
-      "advisory_level": 3,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Georgia. Includes safety and security, insurance, entry requirements and legal differences. ",
-      "public_updated_at": "2026-11-12T16:54:23+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/georgia"
     },
     {
       "name": "Palestine",
