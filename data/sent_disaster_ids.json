@@ -105,11 +105,6 @@
       "fingerprint": "efc4b3e4b392bb04c086d8f068dd4c0049ce8ac3c98d5f362a8c7cb405e1df2c",
       "recorded_at": "2026-10-31T16:05:45Z"
     },
-    "WF1033035": {
-      "last_updated": "2026-10-28T00:00:00",
-      "fingerprint": "b05ec5cbcb7fdad2bcd93b551b90dce6607e594f9771d55115f172bb92a7228a",
-      "recorded_at": "2026-10-29T11:35:40Z"
-    },
     "WF1033034": {
       "last_updated": "2026-10-30T00:00:00",
       "fingerprint": "5d45bd2d4c0a838488bdb96097e2c313d815dfc473887a216b84e23814d1a27e",
@@ -159,11 +154,6 @@
       "last_updated": "2026-10-24T02:31:28",
       "fingerprint": "e44a8d5ac1a79a930e42288af142307bb60283e6c9f1dbc4fc9857b9950ecb9d",
       "recorded_at": "2026-10-31T00:05:33Z"
-    },
-    "EQ1573517": {
-      "last_updated": "2026-10-24T02:35:57",
-      "fingerprint": "d5fef1bbe19fea467c46142680665e754d821c653d5ea9d3f438988945949100",
-      "recorded_at": "2026-10-29T11:05:49Z"
     },
     "WF1033135": {
       "last_updated": "2026-10-29T00:00:00",
@@ -769,11 +759,6 @@
       "last_updated": "2026-10-30T00:00:00",
       "fingerprint": "717f4fe308b31eff3528ae8bb2048bde0cd25440d5fd083747329b9c6b25a917",
       "recorded_at": "2026-10-30T21:05:27Z"
-    },
-    "WF1033298": {
-      "last_updated": "2026-10-28T00:00:00",
-      "fingerprint": "23b65bb2ae67017f756b835966632b2ad66cd3988c4008a9e145a2e51c3e1545",
-      "recorded_at": "2026-10-29T11:35:40Z"
     },
     "WF1033300": {
       "last_updated": "2026-10-31T00:00:00",
@@ -8482,8 +8467,8 @@
     },
     "WF1034380": {
       "last_updated": "2026-12-12T00:00:00",
-      "fingerprint": "0dd0bfa25baaabb817c11d06ac3b1ffcd3dc909cdfee49915185e828e7e04ec2",
-      "recorded_at": "2026-12-12T22:35:18Z"
+      "fingerprint": "4462bf789ffdefe81135492a7df34f36644f8db281f11e99e8eb240b3f8a91eb",
+      "recorded_at": "2026-12-13T12:05:58Z"
     },
     "WF1034360": {
       "last_updated": "2026-12-11T00:00:00",
@@ -8547,8 +8532,8 @@
     },
     "WF1034352": {
       "last_updated": "2026-12-12T00:00:00",
-      "fingerprint": "e937004ffa223d1912dfa896e555de3004d699c7e0d24faa10d36941180978aa",
-      "recorded_at": "2026-12-12T21:36:26Z"
+      "fingerprint": "518d1a60c537bef2b9f19bb488eb06dde4cd89e25b1b11697f3652d0caf67f76",
+      "recorded_at": "2026-12-13T12:05:58Z"
     },
     "WF1034354": {
       "last_updated": "2026-12-11T00:00:00",
@@ -8747,8 +8732,8 @@
     },
     "WF1034401": {
       "last_updated": "2026-12-12T00:00:00",
-      "fingerprint": "62246fb76262418b99ab27247c9b712fb5a56e183cfc88a47614f98a698c8856",
-      "recorded_at": "2026-12-12T22:35:18Z"
+      "fingerprint": "8b248f39ac3afa5535b7a9912ae3da7b14abedf1936798770a191c92e114de1a",
+      "recorded_at": "2026-12-13T12:05:58Z"
     },
     "WF1034406": {
       "last_updated": "2026-12-12T00:00:00",
@@ -8887,8 +8872,8 @@
     },
     "WF1034415": {
       "last_updated": "2026-12-12T00:00:00",
-      "fingerprint": "76b1dc577ba5cdeccfd5254d3f0df0f27e39afb8df5ae671e4638cb3d8983aef",
-      "recorded_at": "2026-12-12T22:35:18Z"
+      "fingerprint": "e0f5e96fc335cca2d22239051061ab9f1fbfb60850e8c329ae28c854a4f38bf1",
+      "recorded_at": "2026-12-13T12:05:58Z"
     },
     "WF1034418": {
       "last_updated": "2026-12-12T00:00:00",
@@ -8952,8 +8937,8 @@
     },
     "WF1034420": {
       "last_updated": "2026-12-12T00:00:00",
-      "fingerprint": "5043c4265a34dcc3d35b44392f81a91a0dcd0c8bd8a14e2a6963793259eba565",
-      "recorded_at": "2026-12-13T07:35:19Z"
+      "fingerprint": "dee3bf0579edeca651af5b9d49b44daaac9c9f1bfd0bffbd4526df34c47375a8",
+      "recorded_at": "2026-12-13T12:05:58Z"
     },
     "WF1034421": {
       "last_updated": "2026-12-12T00:00:00",
@@ -9054,6 +9039,21 @@
       "last_updated": "2026-12-13T00:00:00",
       "fingerprint": "8305d0f48452eeaa26615b6cbf6066d57cb5ca5554ed087a27d53ceafdbbd21d",
       "recorded_at": "2026-12-13T11:05:27Z"
+    },
+    "EQ1582471": {
+      "last_updated": "2026-12-13T10:34:46",
+      "fingerprint": "d26d7da71ac6246b3f241eed6f1ec2d0681c93c6456f2deedda8c30113b144da",
+      "recorded_at": "2026-12-13T12:05:58Z"
+    },
+    "WF1034435": {
+      "last_updated": "2026-12-13T00:00:00",
+      "fingerprint": "ef600ff5bbc95048f7167868d13de81be352a0285f505e9d42919dc198859837",
+      "recorded_at": "2026-12-13T12:05:58Z"
+    },
+    "WF1034436": {
+      "last_updated": "2026-12-13T00:00:00",
+      "fingerprint": "51bdfbecdc00192bef437c9b9a80f4cef566c11ec048bd3f59d32e8a0bf40310",
+      "recorded_at": "2026-12-13T12:05:58Z"
     }
   }
 }
