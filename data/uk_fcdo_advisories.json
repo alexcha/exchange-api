@@ -3,9 +3,22 @@
   "source": "UK FCDO (gov.uk Content API)",
   "source_url": "https://www.gov.uk/foreign-travel-advice",
   "license": "Open Government Licence v3.0 (Crown copyright)",
-  "generated_at": "2026-12-14T16:34:55.587222+00:00",
+  "generated_at": "2026-12-14T17:04:55.901716+00:00",
   "count": 226,
   "data": [
+    {
+      "name": "Chad",
+      "slug": "chad",
+      "alert_status_raw": [
+        "avoid_all_travel_to_parts",
+        "avoid_all_but_essential_travel_to_parts"
+      ],
+      "advisory_level": 3,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Chad. Includes safety and security, insurance, entry requirements and legal differences.",
+      "public_updated_at": "2026-12-14T16:38:42+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/chad"
+    },
     {
       "name": "Maldives",
       "slug": "maldives",
@@ -1385,18 +1398,6 @@
       "summary": "FCDO travel advice for Togo. Includes safety and security, insurance, entry requirements and legal differences. ",
       "public_updated_at": "2026-11-04T16:27:18+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/togo"
-    },
-    {
-      "name": "Chad",
-      "slug": "chad",
-      "alert_status_raw": [
-        "avoid_all_travel_to_parts"
-      ],
-      "advisory_level": 3,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Chad. Includes safety and security, insurance, entry requirements and legal differences.",
-      "public_updated_at": "2026-11-04T14:33:29+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/chad"
     },
     {
       "name": "Mongolia",
