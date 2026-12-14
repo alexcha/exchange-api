@@ -3,9 +3,31 @@
   "source": "UK FCDO (gov.uk Content API)",
   "source_url": "https://www.gov.uk/foreign-travel-advice",
   "license": "Open Government Licence v3.0 (Crown copyright)",
-  "generated_at": "2026-12-14T15:04:52.332796+00:00",
+  "generated_at": "2026-12-14T15:35:09.634625+00:00",
   "count": 226,
   "data": [
+    {
+      "name": "Naoero",
+      "slug": "naoero",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Naoero. Includes safety and security, insurance, entry requirements and legal differences.",
+      "public_updated_at": "2026-12-14T15:18:22+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/naoero"
+    },
+    {
+      "name": "Bangladesh",
+      "slug": "bangladesh",
+      "alert_status_raw": [
+        "avoid_all_but_essential_travel_to_parts"
+      ],
+      "advisory_level": 2,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Bangladesh. Includes safety and security, insurance, entry requirements and legal differences.",
+      "public_updated_at": "2026-10-22T09:30:24+01:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/bangladesh"
+    },
     {
       "name": "Georgia",
       "slug": "georgia",
@@ -118,18 +140,6 @@
       "summary": "FCDO travel advice for Maldives. Includes safety and security, insurance, entry requirements and legal differences.",
       "public_updated_at": "2026-12-09T13:45:55+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/maldives"
-    },
-    {
-      "name": "Bangladesh",
-      "slug": "bangladesh",
-      "alert_status_raw": [
-        "avoid_all_but_essential_travel_to_parts"
-      ],
-      "advisory_level": 2,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Bangladesh. Includes safety and security, insurance, entry requirements and legal differences.",
-      "public_updated_at": "2026-10-22T09:30:24+01:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/bangladesh"
     },
     {
       "name": "South Korea",
@@ -396,16 +406,6 @@
       "summary": "FCDO travel advice for Tuvalu. Includes safety and security, insurance, entry requirements and legal differences.  \r\n",
       "public_updated_at": "2026-12-02T16:17:01+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/tuvalu"
-    },
-    {
-      "name": "Naoero",
-      "slug": "naoero",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Naoero. Includes safety and security, insurance, entry requirements and legal differences.",
-      "public_updated_at": "2026-12-02T16:16:51+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/naoero"
     },
     {
       "name": "Trinidad and Tobago",
