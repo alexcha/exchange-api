@@ -3,9 +3,34 @@
   "source": "UK FCDO (gov.uk Content API)",
   "source_url": "https://www.gov.uk/foreign-travel-advice",
   "license": "Open Government Licence v3.0 (Crown copyright)",
-  "generated_at": "2026-12-15T13:04:51.430899+00:00",
+  "generated_at": "2026-12-15T13:34:49.813353+00:00",
   "count": 226,
   "data": [
+    {
+      "name": "Ecuador",
+      "slug": "ecuador",
+      "alert_status_raw": [
+        "avoid_all_but_essential_travel_to_parts"
+      ],
+      "advisory_level": 2,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Ecuador. Includes safety and security, insurance, entry requirements and legal differences.  ",
+      "public_updated_at": "2026-12-15T13:29:16+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/ecuador"
+    },
+    {
+      "name": "Lebanon",
+      "slug": "lebanon",
+      "alert_status_raw": [
+        "avoid_all_travel_to_parts",
+        "avoid_all_but_essential_travel_to_parts"
+      ],
+      "advisory_level": 3,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Lebanon. Includes safety and security, insurance, entry requirements and legal differences.  ",
+      "public_updated_at": "2026-12-08T15:06:59+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/lebanon"
+    },
     {
       "name": "Saudi Arabia",
       "slug": "saudi-arabia",
@@ -85,19 +110,6 @@
       "summary": "FCDO travel advice for Serbia. Includes safety and security, insurance, entry requirements and legal differences. ",
       "public_updated_at": "2026-12-12T09:46:47+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/serbia"
-    },
-    {
-      "name": "Lebanon",
-      "slug": "lebanon",
-      "alert_status_raw": [
-        "avoid_all_travel_to_parts",
-        "avoid_all_but_essential_travel_to_parts"
-      ],
-      "advisory_level": 3,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Lebanon. Includes safety and security, insurance, entry requirements and legal differences.  ",
-      "public_updated_at": "2026-12-08T15:06:59+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/lebanon"
     },
     {
       "name": "Nigeria",
@@ -1013,18 +1025,6 @@
       "summary": "FCDO travel advice for USA. Includes safety and security, insurance, entry requirements and legal differences. ",
       "public_updated_at": "2026-11-20T19:57:12+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/usa"
-    },
-    {
-      "name": "Ecuador",
-      "slug": "ecuador",
-      "alert_status_raw": [
-        "avoid_all_but_essential_travel_to_parts"
-      ],
-      "advisory_level": 2,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Ecuador. Includes safety and security, insurance, entry requirements and legal differences.  ",
-      "public_updated_at": "2026-11-20T13:14:04+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/ecuador"
     },
     {
       "name": "Laos",
