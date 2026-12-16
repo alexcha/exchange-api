@@ -3,9 +3,19 @@
   "source": "UK FCDO (gov.uk Content API)",
   "source_url": "https://www.gov.uk/foreign-travel-advice",
   "license": "Open Government Licence v3.0 (Crown copyright)",
-  "generated_at": "2026-12-16T11:04:50.623853+00:00",
+  "generated_at": "2026-12-16T12:04:58.078946+00:00",
   "count": 226,
   "data": [
+    {
+      "name": "South Africa",
+      "slug": "south-africa",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for South Africa. Includes safety and security, insurance, entry requirements and legal differences.  ",
+      "public_updated_at": "2026-12-16T11:10:00+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/south-africa"
+    },
     {
       "name": "Lebanon",
       "slug": "lebanon",
@@ -1362,16 +1372,6 @@
       "summary": "FCDO travel advice for Honduras. Includes safety and security, insurance, entry requirements and legal differences.",
       "public_updated_at": "2026-11-05T14:10:43+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/honduras"
-    },
-    {
-      "name": "South Africa",
-      "slug": "south-africa",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for South Africa. Includes safety and security, insurance, entry requirements and legal differences.  ",
-      "public_updated_at": "2026-11-05T11:07:46+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/south-africa"
     },
     {
       "name": "Benin",
