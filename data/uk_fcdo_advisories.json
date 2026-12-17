@@ -3,9 +3,29 @@
   "source": "UK FCDO (gov.uk Content API)",
   "source_url": "https://www.gov.uk/foreign-travel-advice",
   "license": "Open Government Licence v3.0 (Crown copyright)",
-  "generated_at": "2026-12-17T15:38:07.137610+00:00",
+  "generated_at": "2026-12-17T17:10:44.998324+00:00",
   "count": 226,
   "data": [
+    {
+      "name": "Japan",
+      "slug": "japan",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Japan. Includes safety and security, insurance, entry requirements and legal differences.\r\n",
+      "public_updated_at": "2026-12-17T16:49:38+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/japan"
+    },
+    {
+      "name": "Paraguay",
+      "slug": "paraguay",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Paraguay. Includes safety and security, insurance, entry requirements and legal differences. ",
+      "public_updated_at": "2026-12-17T16:07:34+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/paraguay"
+    },
     {
       "name": "Nigeria",
       "slug": "nigeria",
@@ -175,16 +195,6 @@
       "summary": "FCDO travel advice for Yemen. Includes safety and security, insurance, entry requirements and legal differences.  ",
       "public_updated_at": "2026-12-10T16:43:18+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/yemen"
-    },
-    {
-      "name": "Paraguay",
-      "slug": "paraguay",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Paraguay. Includes safety and security, insurance, entry requirements and legal differences. ",
-      "public_updated_at": "2026-12-10T13:01:18+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/paraguay"
     },
     {
       "name": "Pakistan",
@@ -971,16 +981,6 @@
       "summary": "FCDO travel advice for Ethiopia. Includes safety and security, insurance, entry requirements and legal differences. ​​ ",
       "public_updated_at": "2026-11-30T14:39:48+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/ethiopia"
-    },
-    {
-      "name": "Japan",
-      "slug": "japan",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Japan. Includes safety and security, insurance, entry requirements and legal differences.\r\n",
-      "public_updated_at": "2026-11-30T10:37:52+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/japan"
     },
     {
       "name": "Mauritius",
