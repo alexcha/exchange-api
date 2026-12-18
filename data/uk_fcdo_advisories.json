@@ -3,9 +3,22 @@
   "source": "UK FCDO (gov.uk Content API)",
   "source_url": "https://www.gov.uk/foreign-travel-advice",
   "license": "Open Government Licence v3.0 (Crown copyright)",
-  "generated_at": "2026-12-18T16:42:47.672573+00:00",
+  "generated_at": "2026-12-18T17:41:43.052794+00:00",
   "count": 226,
   "data": [
+    {
+      "name": "Colombia",
+      "slug": "colombia",
+      "alert_status_raw": [
+        "avoid_all_travel_to_parts",
+        "avoid_all_but_essential_travel_to_parts"
+      ],
+      "advisory_level": 3,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Colombia. Includes safety and security, insurance, entry requirements and legal differences.",
+      "public_updated_at": "2026-12-18T16:59:31+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/colombia"
+    },
     {
       "name": "France",
       "slug": "france",
@@ -135,18 +148,6 @@
       "summary": "FCDO travel advice for Slovakia. Includes safety and security, insurance, entry requirements and legal differences.  ",
       "public_updated_at": "2026-12-18T16:30:28+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/slovakia"
-    },
-    {
-      "name": "Colombia",
-      "slug": "colombia",
-      "alert_status_raw": [
-        "avoid_all_but_essential_travel_to_parts"
-      ],
-      "advisory_level": 2,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Colombia. Includes safety and security, insurance, entry requirements and legal differences.",
-      "public_updated_at": "2026-11-23T10:55:23+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/colombia"
     },
     {
       "name": "Romania",
