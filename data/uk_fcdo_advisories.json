@@ -3,7 +3,7 @@
   "source": "UK FCDO (gov.uk Content API)",
   "source_url": "https://www.gov.uk/foreign-travel-advice",
   "license": "Open Government Licence v3.0 (Crown copyright)",
-  "generated_at": "2026-12-18T14:03:16.236054+00:00",
+  "generated_at": "2026-12-18T16:42:47.672573+00:00",
   "count": 226,
   "data": [
     {
@@ -13,8 +13,312 @@
       "advisory_level": 1,
       "risk_score": null,
       "summary": "FCDO travel advice for France. Includes safety and security, insurance, entry requirements and legal differences.",
-      "public_updated_at": "2026-12-18T12:13:57+00:00",
+      "public_updated_at": "2026-12-18T16:35:32+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/france"
+    },
+    {
+      "name": "Estonia",
+      "slug": "estonia",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Estonia. Includes safety and security, insurance, entry requirements and legal differences.  ",
+      "public_updated_at": "2026-12-18T16:33:20+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/estonia"
+    },
+    {
+      "name": "Switzerland",
+      "slug": "switzerland",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Switzerland. Includes safety and security, insurance, entry requirements and legal differences. ",
+      "public_updated_at": "2026-12-18T16:33:16+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/switzerland"
+    },
+    {
+      "name": "Denmark",
+      "slug": "denmark",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Denmark. Includes safety and security, insurance, entry requirements and legal differences.  ",
+      "public_updated_at": "2026-12-18T16:33:01+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/denmark"
+    },
+    {
+      "name": "Sweden",
+      "slug": "sweden",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Sweden. Includes safety and security, insurance, entry requirements and legal differences.  ",
+      "public_updated_at": "2026-12-18T16:32:54+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/sweden"
+    },
+    {
+      "name": "Czechia",
+      "slug": "czechia",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Czechia. Includes safety and security, insurance, entry requirements and legal differences.  ",
+      "public_updated_at": "2026-12-18T16:32:40+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/czechia"
+    },
+    {
+      "name": "Spain",
+      "slug": "spain",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Spain. Includes safety and security, insurance, entry requirements and legal differences.",
+      "public_updated_at": "2026-12-18T16:32:31+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/spain"
+    },
+    {
+      "name": "Croatia",
+      "slug": "croatia",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Croatia. Includes safety and security, insurance, entry requirements and legal differences.  ",
+      "public_updated_at": "2026-12-18T16:32:14+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/croatia"
+    },
+    {
+      "name": "Bulgaria",
+      "slug": "bulgaria",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Bulgaria. Includes safety and security, insurance, entry requirements and legal differences.  ",
+      "public_updated_at": "2026-12-18T16:31:55+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/bulgaria"
+    },
+    {
+      "name": "Belgium",
+      "slug": "belgium",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Belgium. Includes safety and security, insurance, entry requirements and legal differences.   ",
+      "public_updated_at": "2026-12-18T16:31:32+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/belgium"
+    },
+    {
+      "name": "Slovenia",
+      "slug": "slovenia",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Slovenia. Includes safety and security, insurance, entry requirements and legal differences.",
+      "public_updated_at": "2026-12-18T16:31:09+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/slovenia"
+    },
+    {
+      "name": "Austria",
+      "slug": "austria",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Austria. Includes safety and security, insurance, entry requirements and legal differences.",
+      "public_updated_at": "2026-12-18T16:31:04+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/austria"
+    },
+    {
+      "name": "Slovakia",
+      "slug": "slovakia",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Slovakia. Includes safety and security, insurance, entry requirements and legal differences.  ",
+      "public_updated_at": "2026-12-18T16:30:28+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/slovakia"
+    },
+    {
+      "name": "Colombia",
+      "slug": "colombia",
+      "alert_status_raw": [
+        "avoid_all_but_essential_travel_to_parts"
+      ],
+      "advisory_level": 2,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Colombia. Includes safety and security, insurance, entry requirements and legal differences.",
+      "public_updated_at": "2026-11-23T10:55:23+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/colombia"
+    },
+    {
+      "name": "Romania",
+      "slug": "romania",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Romania. Includes safety and security, insurance, entry requirements and legal differences.  ",
+      "public_updated_at": "2026-12-18T16:29:52+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/romania"
+    },
+    {
+      "name": "Italy",
+      "slug": "italy",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Italy. Includes safety and security, insurance, entry requirements and legal differences.  \r\n",
+      "public_updated_at": "2026-12-18T16:29:45+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/italy"
+    },
+    {
+      "name": "Iceland",
+      "slug": "iceland",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Iceland. Includes safety and security, insurance, entry requirements and legal differences. \r\n\r\n",
+      "public_updated_at": "2026-12-18T16:29:34+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/iceland"
+    },
+    {
+      "name": "Hungary",
+      "slug": "hungary",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Hungary. Includes safety and security, insurance, entry requirements and legal differences. \r\n\r\n",
+      "public_updated_at": "2026-12-18T16:29:26+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/hungary"
+    },
+    {
+      "name": "Greece",
+      "slug": "greece",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Greece. Includes safety and security, insurance, entry requirements and legal differences. ",
+      "public_updated_at": "2026-12-18T16:29:08+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/greece"
+    },
+    {
+      "name": "Germany",
+      "slug": "germany",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Germany. Includes safety and security, insurance, entry requirements and legal differences.  \r\n",
+      "public_updated_at": "2026-12-18T16:28:56+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/germany"
+    },
+    {
+      "name": "Portugal",
+      "slug": "portugal",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Portugal. Includes safety and security, insurance, entry requirements and legal differences. ",
+      "public_updated_at": "2026-12-18T16:28:30+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/portugal"
+    },
+    {
+      "name": "Norway",
+      "slug": "norway",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Norway. Includes safety and security, insurance, entry requirements and legal differences. ",
+      "public_updated_at": "2026-12-18T16:27:22+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/norway"
+    },
+    {
+      "name": "Netherlands",
+      "slug": "netherlands",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for the Netherlands. Includes safety and security, insurance, entry requirements and legal differences.  ",
+      "public_updated_at": "2026-12-18T16:27:19+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/netherlands"
+    },
+    {
+      "name": "Malta",
+      "slug": "malta",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Malta. Includes safety and security, insurance, entry requirements and legal differences. ",
+      "public_updated_at": "2026-12-18T16:27:15+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/malta"
+    },
+    {
+      "name": "Luxembourg",
+      "slug": "luxembourg",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Luxembourg. Includes safety and security, insurance, entry requirements and legal differences.\r\n",
+      "public_updated_at": "2026-12-18T16:27:13+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/luxembourg"
+    },
+    {
+      "name": "Lithuania",
+      "slug": "lithuania",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Lithuania. Includes safety and security, insurance, entry requirements and legal differences.  ",
+      "public_updated_at": "2026-12-18T16:27:10+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/lithuania"
+    },
+    {
+      "name": "Liechtenstein",
+      "slug": "liechtenstein",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Liechtenstein. Includes safety and security, insurance, entry requirements and legal differences.",
+      "public_updated_at": "2026-12-18T16:27:07+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/liechtenstein"
+    },
+    {
+      "name": "Poland",
+      "slug": "poland",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Poland. Includes safety and security, insurance, entry requirements and legal differences.  ",
+      "public_updated_at": "2026-12-18T16:26:16+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/poland"
+    },
+    {
+      "name": "Latvia",
+      "slug": "latvia",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Latvia. Includes safety and security, insurance, entry requirements and legal differences.  \r\n\r\n",
+      "public_updated_at": "2026-12-18T16:26:15+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/latvia"
+    },
+    {
+      "name": "Finland",
+      "slug": "finland",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Finland. Includes safety and security, insurance, entry requirements and legal differences.\r\n\r\n\r\n\r\n\r\n",
+      "public_updated_at": "2026-12-18T16:25:20+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/finland"
+    },
+    {
+      "name": "Guatemala",
+      "slug": "guatemala",
+      "alert_status_raw": [
+        "avoid_all_but_essential_travel_to_parts"
+      ],
+      "advisory_level": 2,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Guatemala. Includes safety and security, insurance, entry requirements and legal differences.",
+      "public_updated_at": "2026-12-18T16:22:27+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/guatemala"
     },
     {
       "name": "Japan",
@@ -70,16 +374,6 @@
       "summary": "FCDO travel advice for Panama. Includes safety and security, insurance, entry requirements and legal differences. ",
       "public_updated_at": "2026-12-16T16:19:55+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/panama"
-    },
-    {
-      "name": "Spain",
-      "slug": "spain",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Spain. Includes safety and security, insurance, entry requirements and legal differences.",
-      "public_updated_at": "2026-12-01T11:37:46+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/spain"
     },
     {
       "name": "South Africa",
@@ -282,18 +576,6 @@
       "summary": "FCDO travel advice for Indonesia. Includes safety and security, insurance, entry requirements and legal differences.",
       "public_updated_at": "2026-12-07T04:18:04+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/indonesia"
-    },
-    {
-      "name": "Guatemala",
-      "slug": "guatemala",
-      "alert_status_raw": [
-        "avoid_all_but_essential_travel_to_parts"
-      ],
-      "advisory_level": 2,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Guatemala. Includes safety and security, insurance, entry requirements and legal differences.",
-      "public_updated_at": "2026-12-06T00:34:01+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/guatemala"
     },
     {
       "name": "Australia",
@@ -518,36 +800,6 @@
       "web_url": "https://www.gov.uk/foreign-travel-advice/belize"
     },
     {
-      "name": "Finland",
-      "slug": "finland",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Finland. Includes safety and security, insurance, entry requirements and legal differences.\r\n\r\n\r\n\r\n\r\n",
-      "public_updated_at": "2026-12-02T11:08:12+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/finland"
-    },
-    {
-      "name": "Lithuania",
-      "slug": "lithuania",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Lithuania. Includes safety and security, insurance, entry requirements and legal differences.  ",
-      "public_updated_at": "2026-12-02T10:53:11+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/lithuania"
-    },
-    {
-      "name": "Latvia",
-      "slug": "latvia",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Latvia. Includes safety and security, insurance, entry requirements and legal differences.  \r\n\r\n",
-      "public_updated_at": "2026-12-02T10:42:36+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/latvia"
-    },
-    {
       "name": "The Bahamas",
       "slug": "the-bahamas",
       "alert_status_raw": [],
@@ -604,76 +856,6 @@
       "web_url": "https://www.gov.uk/foreign-travel-advice/israel"
     },
     {
-      "name": "Switzerland",
-      "slug": "switzerland",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Switzerland. Includes safety and security, insurance, entry requirements and legal differences. ",
-      "public_updated_at": "2026-12-01T11:39:03+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/switzerland"
-    },
-    {
-      "name": "Sweden",
-      "slug": "sweden",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Sweden. Includes safety and security, insurance, entry requirements and legal differences.  ",
-      "public_updated_at": "2026-12-01T11:38:31+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/sweden"
-    },
-    {
-      "name": "Slovenia",
-      "slug": "slovenia",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Slovenia. Includes safety and security, insurance, entry requirements and legal differences.",
-      "public_updated_at": "2026-12-01T11:36:18+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/slovenia"
-    },
-    {
-      "name": "Germany",
-      "slug": "germany",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Germany. Includes safety and security, insurance, entry requirements and legal differences.  \r\n",
-      "public_updated_at": "2026-12-01T11:36:06+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/germany"
-    },
-    {
-      "name": "Slovakia",
-      "slug": "slovakia",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Slovakia. Includes safety and security, insurance, entry requirements and legal differences.  ",
-      "public_updated_at": "2026-12-01T11:35:46+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/slovakia"
-    },
-    {
-      "name": "Estonia",
-      "slug": "estonia",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Estonia. Includes safety and security, insurance, entry requirements and legal differences.  ",
-      "public_updated_at": "2026-12-01T11:35:27+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/estonia"
-    },
-    {
-      "name": "Denmark",
-      "slug": "denmark",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Denmark. Includes safety and security, insurance, entry requirements and legal differences.  ",
-      "public_updated_at": "2026-12-01T11:35:09+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/denmark"
-    },
-    {
       "name": "San Marino",
       "slug": "san-marino",
       "alert_status_raw": [],
@@ -682,16 +864,6 @@
       "summary": "FCDO travel advice for San Marino. Includes safety and security, insurance, entry requirements and legal differences. ",
       "public_updated_at": "2026-12-01T11:34:50+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/san-marino"
-    },
-    {
-      "name": "Czechia",
-      "slug": "czechia",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Czechia. Includes safety and security, insurance, entry requirements and legal differences.  ",
-      "public_updated_at": "2026-12-01T11:34:48+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/czechia"
     },
     {
       "name": "Cyprus",
@@ -716,16 +888,6 @@
       "web_url": "https://www.gov.uk/foreign-travel-advice/russia"
     },
     {
-      "name": "Croatia",
-      "slug": "croatia",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Croatia. Includes safety and security, insurance, entry requirements and legal differences.  ",
-      "public_updated_at": "2026-12-01T11:34:08+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/croatia"
-    },
-    {
       "name": "North Macedonia",
       "slug": "north-macedonia",
       "alert_status_raw": [],
@@ -736,16 +898,6 @@
       "web_url": "https://www.gov.uk/foreign-travel-advice/north-macedonia"
     },
     {
-      "name": "Netherlands",
-      "slug": "netherlands",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for the Netherlands. Includes safety and security, insurance, entry requirements and legal differences.  ",
-      "public_updated_at": "2026-12-01T11:33:53+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/netherlands"
-    },
-    {
       "name": "Montenegro",
       "slug": "montenegro",
       "alert_status_raw": [],
@@ -754,16 +906,6 @@
       "summary": "FCDO travel advice for Montenegro. Includes safety and security, insurance, entry requirements and legal differences.  ",
       "public_updated_at": "2026-12-01T11:33:49+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/montenegro"
-    },
-    {
-      "name": "Bulgaria",
-      "slug": "bulgaria",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Bulgaria. Includes safety and security, insurance, entry requirements and legal differences.  ",
-      "public_updated_at": "2026-12-01T11:33:46+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/bulgaria"
     },
     {
       "name": "Monaco",
@@ -788,36 +930,6 @@
       "web_url": "https://www.gov.uk/foreign-travel-advice/moldova"
     },
     {
-      "name": "Romania",
-      "slug": "romania",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Romania. Includes safety and security, insurance, entry requirements and legal differences.  ",
-      "public_updated_at": "2026-12-01T11:33:41+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/romania"
-    },
-    {
-      "name": "Malta",
-      "slug": "malta",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Malta. Includes safety and security, insurance, entry requirements and legal differences. ",
-      "public_updated_at": "2026-12-01T11:33:36+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/malta"
-    },
-    {
-      "name": "Luxembourg",
-      "slug": "luxembourg",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Luxembourg. Includes safety and security, insurance, entry requirements and legal differences.\r\n",
-      "public_updated_at": "2026-12-01T11:33:32+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/luxembourg"
-    },
-    {
       "name": "Bosnia and Herzegovina",
       "slug": "bosnia-and-herzegovina",
       "alert_status_raw": [],
@@ -838,26 +950,6 @@
       "web_url": "https://www.gov.uk/foreign-travel-advice/kosovo"
     },
     {
-      "name": "Italy",
-      "slug": "italy",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Italy. Includes safety and security, insurance, entry requirements and legal differences.  \r\n",
-      "public_updated_at": "2026-12-01T11:33:18+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/italy"
-    },
-    {
-      "name": "Portugal",
-      "slug": "portugal",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Portugal. Includes safety and security, insurance, entry requirements and legal differences. ",
-      "public_updated_at": "2026-12-01T11:33:16+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/portugal"
-    },
-    {
       "name": "Ireland",
       "slug": "ireland",
       "alert_status_raw": [],
@@ -866,46 +958,6 @@
       "summary": "FCDO travel advice for Ireland. Includes safety and security, insurance, entry requirements and legal differences.  \r\n\r\n",
       "public_updated_at": "2026-12-01T11:33:15+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/ireland"
-    },
-    {
-      "name": "Iceland",
-      "slug": "iceland",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Iceland. Includes safety and security, insurance, entry requirements and legal differences. \r\n\r\n",
-      "public_updated_at": "2026-12-01T11:33:11+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/iceland"
-    },
-    {
-      "name": "Hungary",
-      "slug": "hungary",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Hungary. Includes safety and security, insurance, entry requirements and legal differences. \r\n\r\n",
-      "public_updated_at": "2026-12-01T11:33:06+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/hungary"
-    },
-    {
-      "name": "Belgium",
-      "slug": "belgium",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Belgium. Includes safety and security, insurance, entry requirements and legal differences.   ",
-      "public_updated_at": "2026-12-01T11:33:04+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/belgium"
-    },
-    {
-      "name": "Greece",
-      "slug": "greece",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Greece. Includes safety and security, insurance, entry requirements and legal differences. ",
-      "public_updated_at": "2026-12-01T11:33:03+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/greece"
     },
     {
       "name": "Belarus",
@@ -918,26 +970,6 @@
       "summary": "FCDO travel advice for Belarus. Includes safety and security, insurance, entry requirements and legal differences.",
       "public_updated_at": "2026-12-01T11:32:40+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/belarus"
-    },
-    {
-      "name": "Poland",
-      "slug": "poland",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Poland. Includes safety and security, insurance, entry requirements and legal differences.  ",
-      "public_updated_at": "2026-12-01T11:32:21+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/poland"
-    },
-    {
-      "name": "Austria",
-      "slug": "austria",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Austria. Includes safety and security, insurance, entry requirements and legal differences.",
-      "public_updated_at": "2026-12-01T11:32:20+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/austria"
     },
     {
       "name": "Andorra",
@@ -958,16 +990,6 @@
       "summary": "FCDO travel advice for Albania. Includes safety and security, insurance, entry requirements and legal differences.",
       "public_updated_at": "2026-12-01T11:31:44+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/albania"
-    },
-    {
-      "name": "Norway",
-      "slug": "norway",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Norway. Includes safety and security, insurance, entry requirements and legal differences. ",
-      "public_updated_at": "2026-12-01T11:31:33+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/norway"
     },
     {
       "name": "Ethiopia",
@@ -1023,18 +1045,6 @@
       "summary": "FCDO travel advice for Mexico. Includes safety and security, insurance, entry requirements and legal differences.  ",
       "public_updated_at": "2026-11-24T10:36:16+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/mexico"
-    },
-    {
-      "name": "Colombia",
-      "slug": "colombia",
-      "alert_status_raw": [
-        "avoid_all_but_essential_travel_to_parts"
-      ],
-      "advisory_level": 2,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Colombia. Includes safety and security, insurance, entry requirements and legal differences.",
-      "public_updated_at": "2026-11-23T10:55:23+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/colombia"
     },
     {
       "name": "USA",
@@ -1618,16 +1628,6 @@
       "summary": "FCDO travel advice for Mayotte. Includes safety and security, insurance, entry requirements and legal differences.  ",
       "public_updated_at": "2025-12-10T13:41:54+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/mayotte"
-    },
-    {
-      "name": "Liechtenstein",
-      "slug": "liechtenstein",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Liechtenstein. Includes safety and security, insurance, entry requirements and legal differences.",
-      "public_updated_at": "2026-08-11T10:17:45+01:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/liechtenstein"
     },
     {
       "name": "Gibraltar (British Overseas Territory)",
