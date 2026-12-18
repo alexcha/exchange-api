@@ -1,6 +1,6 @@
 {
   "base": "USD",
-  "last_updated": "2026-12-18T05:23:46Z",
+  "last_updated": "2026-12-18T07:23:51Z",
   "currencies": [
     {
       "code": "AED",
@@ -29,17 +29,17 @@
     },
     {
       "code": "AOA",
-      "rate": 916.333333,
+      "rate": 913,
       "name": "Angolan Kwanza"
     },
     {
       "code": "ARS",
-      "rate": 1619.2353,
+      "rate": 1619.46985,
       "name": "Argentine Peso"
     },
     {
       "code": "AUD",
-      "rate": 1.546884,
+      "rate": 1.54442,
       "name": "Australian Dollar"
     },
     {
@@ -69,7 +69,7 @@
     },
     {
       "code": "BGN",
-      "rate": 1.822865,
+      "rate": 1.821239,
       "name": "Bulgarian Lev"
     },
     {
@@ -99,7 +99,7 @@
     },
     {
       "code": "BRL",
-      "rate": 5.6657,
+      "rate": 5.6661,
       "name": "Brazilian Real"
     },
     {
@@ -109,7 +109,7 @@
     },
     {
       "code": "BTC",
-      "rate": 0.000022433853,
+      "rate": 0.000022309636,
       "name": "Bitcoin"
     },
     {
@@ -134,7 +134,7 @@
     },
     {
       "code": "CAD",
-      "rate": 1.442121,
+      "rate": 1.441247,
       "name": "Canadian Dollar"
     },
     {
@@ -144,7 +144,7 @@
     },
     {
       "code": "CHF",
-      "rate": 0.866358,
+      "rate": 0.865455,
       "name": "Swiss Franc"
     },
     {
@@ -159,17 +159,17 @@
     },
     {
       "code": "CNH",
-      "rate": 6.711233,
+      "rate": 6.706377,
       "name": "Chinese Yuan (Offshore)"
     },
     {
       "code": "CNY",
-      "rate": 6.7062,
+      "rate": 6.7032,
       "name": "Chinese Yuan"
     },
     {
       "code": "COP",
-      "rate": 3452.036216,
+      "rate": 3449.477086,
       "name": "Colombian Peso"
     },
     {
@@ -194,7 +194,7 @@
     },
     {
       "code": "CZK",
-      "rate": 22.829551,
+      "rate": 22.81494,
       "name": "Czech Republic Koruna"
     },
     {
@@ -204,7 +204,7 @@
     },
     {
       "code": "DKK",
-      "rate": 6.967045,
+      "rate": 6.962085,
       "name": "Danish Krone"
     },
     {
@@ -214,12 +214,12 @@
     },
     {
       "code": "DZD",
-      "rate": 139.863699,
+      "rate": 139.88,
       "name": "Algerian Dinar"
     },
     {
       "code": "EGP",
-      "rate": 54.145,
+      "rate": 54.1318,
       "name": "Egyptian Pound"
     },
     {
@@ -234,7 +234,7 @@
     },
     {
       "code": "EUR",
-      "rate": 0.931955,
+      "rate": 0.931305,
       "name": "Euro"
     },
     {
@@ -244,12 +244,12 @@
     },
     {
       "code": "FKP",
-      "rate": 0.781745,
+      "rate": 0.780625,
       "name": "Falkland Islands Pound"
     },
     {
       "code": "GBP",
-      "rate": 0.781745,
+      "rate": 0.780625,
       "name": "British Pound Sterling"
     },
     {
@@ -259,7 +259,7 @@
     },
     {
       "code": "GGP",
-      "rate": 0.781745,
+      "rate": 0.780625,
       "name": "Guernsey Pound"
     },
     {
@@ -269,7 +269,7 @@
     },
     {
       "code": "GIP",
-      "rate": 0.781745,
+      "rate": 0.780625,
       "name": "Gibraltar Pound"
     },
     {
@@ -294,7 +294,7 @@
     },
     {
       "code": "HKD",
-      "rate": 7.833566,
+      "rate": 7.8341,
       "name": "Hong Kong Dollar"
     },
     {
@@ -304,7 +304,7 @@
     },
     {
       "code": "HRK",
-      "rate": 7.022275,
+      "rate": 7.01605,
       "name": "Croatian Kuna"
     },
     {
@@ -314,27 +314,27 @@
     },
     {
       "code": "HUF",
-      "rate": 340.937297,
+      "rate": 341.018958,
       "name": "Hungarian Forint"
     },
     {
       "code": "IDR",
-      "rate": 18426.694544,
+      "rate": 18412.407972,
       "name": "Indonesian Rupiah"
     },
     {
       "code": "ILS",
-      "rate": 3.33295,
+      "rate": 3.3195,
       "name": "Israeli New Sheqel"
     },
     {
       "code": "IMP",
-      "rate": 0.781745,
+      "rate": 0.780625,
       "name": "Manx pound"
     },
     {
       "code": "INR",
-      "rate": 92.281998,
+      "rate": 92.313348,
       "name": "Indian Rupee"
     },
     {
@@ -349,12 +349,12 @@
     },
     {
       "code": "ISK",
-      "rate": 127.14,
+      "rate": 127.05,
       "name": "Icelandic Króna"
     },
     {
       "code": "JEP",
-      "rate": 0.781745,
+      "rate": 0.780625,
       "name": "Jersey Pound"
     },
     {
@@ -369,12 +369,12 @@
     },
     {
       "code": "JPY",
-      "rate": 161.04572222,
+      "rate": 161.12623684,
       "name": "Japanese Yen"
     },
     {
       "code": "KES",
-      "rate": 130.45,
+      "rate": 130.35,
       "name": "Kenyan Shilling"
     },
     {
@@ -399,7 +399,7 @@
     },
     {
       "code": "KRW",
-      "rate": 1344.123585,
+      "rate": 1342.456905,
       "name": "South Korean Won"
     },
     {
@@ -464,7 +464,7 @@
     },
     {
       "code": "MKD",
-      "rate": 57.379836,
+      "rate": 57.342215,
       "name": "Macedonian Denar"
     },
     {
@@ -489,7 +489,7 @@
     },
     {
       "code": "MUR",
-      "rate": 47.300003,
+      "rate": 47.200001,
       "name": "Mauritian Rupee"
     },
     {
@@ -504,12 +504,12 @@
     },
     {
       "code": "MXN",
-      "rate": 19.941899,
+      "rate": 19.949096,
       "name": "Mexican Peso"
     },
     {
       "code": "MYR",
-      "rate": 4.1777,
+      "rate": 4.1759,
       "name": "Malaysian Ringgit"
     },
     {
@@ -534,7 +534,7 @@
     },
     {
       "code": "NOK",
-      "rate": 10.004774,
+      "rate": 9.992662,
       "name": "Norwegian Krone"
     },
     {
@@ -544,12 +544,12 @@
     },
     {
       "code": "NZD",
-      "rate": 1.867213,
+      "rate": 1.865005,
       "name": "New Zealand Dollar"
     },
     {
       "code": "OMR",
-      "rate": 0.384493,
+      "rate": 0.384501,
       "name": "Omani Rial"
     },
     {
@@ -569,7 +569,7 @@
     },
     {
       "code": "PHP",
-      "rate": 64.140746,
+      "rate": 64.166504,
       "name": "Philippine Peso"
     },
     {
@@ -579,7 +579,7 @@
     },
     {
       "code": "PLN",
-      "rate": 4.14395,
+      "rate": 4.141874,
       "name": "Polish Zloty"
     },
     {
@@ -594,17 +594,17 @@
     },
     {
       "code": "RON",
-      "rate": 4.9839,
+      "rate": 4.9809,
       "name": "Romanian Leu"
     },
     {
       "code": "RSD",
-      "rate": 109.720712,
+      "rate": 109.718,
       "name": "Serbian Dinar"
     },
     {
       "code": "RUB",
-      "rate": 83.485592,
+      "rate": 83.499602,
       "name": "Russian Ruble"
     },
     {
@@ -634,17 +634,17 @@
     },
     {
       "code": "SEK",
-      "rate": 10.532783,
+      "rate": 10.515813,
       "name": "Swedish Krona"
     },
     {
       "code": "SGD",
-      "rate": 1.300895,
+      "rate": 1.300205,
       "name": "Singapore Dollar"
     },
     {
       "code": "SHP",
-      "rate": 0.781745,
+      "rate": 0.780625,
       "name": "Saint Helena Pound"
     },
     {
@@ -699,7 +699,7 @@
     },
     {
       "code": "THB",
-      "rate": 34.1555,
+      "rate": 34.1465,
       "name": "Thai Baht"
     },
     {
@@ -724,7 +724,7 @@
     },
     {
       "code": "TRY",
-      "rate": 51.400672,
+      "rate": 51.415497,
       "name": "Turkish Lira"
     },
     {
@@ -734,7 +734,7 @@
     },
     {
       "code": "TWD",
-      "rate": 33.148999,
+      "rate": 33.1535,
       "name": "New Taiwan Dollar"
     },
     {
@@ -794,7 +794,7 @@
     },
     {
       "code": "ZAR",
-      "rate": 17.684305,
+      "rate": 17.677456,
       "name": "South African Rand"
     },
     {
