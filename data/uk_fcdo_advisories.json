@@ -3,9 +3,31 @@
   "source": "UK FCDO (gov.uk Content API)",
   "source_url": "https://www.gov.uk/foreign-travel-advice",
   "license": "Open Government Licence v3.0 (Crown copyright)",
-  "generated_at": "2026-12-21T09:34:59.560105+00:00",
+  "generated_at": "2026-12-21T10:04:52.951190+00:00",
   "count": 226,
   "data": [
+    {
+      "name": "Papua New Guinea",
+      "slug": "papua-new-guinea",
+      "alert_status_raw": [
+        "avoid_all_but_essential_travel_to_parts"
+      ],
+      "advisory_level": 2,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Papua New Guinea. Includes safety and security, insurance, entry requirements and legal differences.",
+      "public_updated_at": "2026-12-21T09:59:35+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/papua-new-guinea"
+    },
+    {
+      "name": "Oman",
+      "slug": "oman",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Oman. Includes safety and security, insurance, entry requirements and legal differences.",
+      "public_updated_at": "2026-11-18T16:31:54+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/oman"
+    },
     {
       "name": "Japan",
       "slug": "japan",
@@ -657,18 +679,6 @@
       "web_url": "https://www.gov.uk/foreign-travel-advice/central-african-republic"
     },
     {
-      "name": "Papua New Guinea",
-      "slug": "papua-new-guinea",
-      "alert_status_raw": [
-        "avoid_all_but_essential_travel_to_parts"
-      ],
-      "advisory_level": 2,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Papua New Guinea. Includes safety and security, insurance, entry requirements and legal differences.",
-      "public_updated_at": "2026-12-02T16:41:01+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/papua-new-guinea"
-    },
-    {
       "name": "Fiji",
       "slug": "fiji",
       "alert_status_raw": [],
@@ -1136,16 +1146,6 @@
       "summary": "Latest FCDO travel advice for Qatar. Includes safety and security, insurance, entry requirements and legal differences.",
       "public_updated_at": "2026-11-18T16:32:02+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/qatar"
-    },
-    {
-      "name": "Oman",
-      "slug": "oman",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Oman. Includes safety and security, insurance, entry requirements and legal differences.",
-      "public_updated_at": "2026-11-18T16:31:54+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/oman"
     },
     {
       "name": "Kuwait",
