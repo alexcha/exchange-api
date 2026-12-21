@@ -3,9 +3,54 @@
   "source": "UK FCDO (gov.uk Content API)",
   "source_url": "https://www.gov.uk/foreign-travel-advice",
   "license": "Open Government Licence v3.0 (Crown copyright)",
-  "generated_at": "2026-12-21T16:34:59.910802+00:00",
+  "generated_at": "2026-12-21T17:04:54.751390+00:00",
   "count": 226,
   "data": [
+    {
+      "name": "Australia",
+      "slug": "australia",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Australia. Includes safety and security, insurance, entry requirements and legal differences.  ",
+      "public_updated_at": "2026-12-21T16:56:29+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/australia"
+    },
+    {
+      "name": "Philippines",
+      "slug": "philippines",
+      "alert_status_raw": [
+        "avoid_all_travel_to_parts"
+      ],
+      "advisory_level": 3,
+      "risk_score": null,
+      "summary": "FCDO travel advice for the Philippines. Includes safety and security, insurance, entry requirements and legal differences. ",
+      "public_updated_at": "2026-12-21T16:40:34+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/philippines"
+    },
+    {
+      "name": "Iraq",
+      "slug": "iraq",
+      "alert_status_raw": [
+        "avoid_all_travel_to_parts",
+        "avoid_all_but_essential_travel_to_parts"
+      ],
+      "advisory_level": 3,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Iraq. Includes safety and security, insurance, entry requirements and legal differences.",
+      "public_updated_at": "2026-11-18T16:31:24+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/iraq"
+    },
+    {
+      "name": "Spain",
+      "slug": "spain",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Spain. Includes safety and security, insurance, entry requirements and legal differences.",
+      "public_updated_at": "2026-12-18T16:32:31+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/spain"
+    },
     {
       "name": "Georgia",
       "slug": "georgia",
@@ -17,16 +62,6 @@
       "summary": "FCDO travel advice for Georgia. Includes safety and security, insurance, entry requirements and legal differences. ",
       "public_updated_at": "2026-12-21T10:46:01+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/georgia"
-    },
-    {
-      "name": "Australia",
-      "slug": "australia",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Australia. Includes safety and security, insurance, entry requirements and legal differences.  ",
-      "public_updated_at": "2026-12-04T16:55:12+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/australia"
     },
     {
       "name": "Papua New Guinea",
@@ -132,16 +167,6 @@
       "summary": "FCDO travel advice for Czechia. Includes safety and security, insurance, entry requirements and legal differences.  ",
       "public_updated_at": "2026-12-18T16:32:40+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/czechia"
-    },
-    {
-      "name": "Spain",
-      "slug": "spain",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Spain. Includes safety and security, insurance, entry requirements and legal differences.",
-      "public_updated_at": "2026-12-18T16:32:31+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/spain"
     },
     {
       "name": "Croatia",
@@ -1158,19 +1183,6 @@
       "web_url": "https://www.gov.uk/foreign-travel-advice/kuwait"
     },
     {
-      "name": "Iraq",
-      "slug": "iraq",
-      "alert_status_raw": [
-        "avoid_all_travel_to_parts",
-        "avoid_all_but_essential_travel_to_parts"
-      ],
-      "advisory_level": 3,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Iraq. Includes safety and security, insurance, entry requirements and legal differences.",
-      "public_updated_at": "2026-11-18T16:31:24+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/iraq"
-    },
-    {
       "name": "Bahrain",
       "slug": "bahrain",
       "alert_status_raw": [],
@@ -1721,18 +1733,6 @@
       "summary": "FCDO travel advice for Pitcairn Island. Includes safety and security, insurance, entry requirements and legal differences.",
       "public_updated_at": "2025-03-27T16:14:53+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/pitcairn-island"
-    },
-    {
-      "name": "Philippines",
-      "slug": "philippines",
-      "alert_status_raw": [
-        "avoid_all_travel_to_parts"
-      ],
-      "advisory_level": 3,
-      "risk_score": null,
-      "summary": "FCDO travel advice for the Philippines. Includes safety and security, insurance, entry requirements and legal differences. ",
-      "public_updated_at": "2026-07-15T09:55:25+01:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/philippines"
     },
     {
       "name": "Korea, DPR (North Korea)",
