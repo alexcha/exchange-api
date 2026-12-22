@@ -3,9 +3,22 @@
   "source": "UK FCDO (gov.uk Content API)",
   "source_url": "https://www.gov.uk/foreign-travel-advice",
   "license": "Open Government Licence v3.0 (Crown copyright)",
-  "generated_at": "2026-12-22T09:34:51.955922+00:00",
+  "generated_at": "2026-12-22T10:05:00.392294+00:00",
   "count": 226,
   "data": [
+    {
+      "name": "Iraq",
+      "slug": "iraq",
+      "alert_status_raw": [
+        "avoid_all_travel_to_parts",
+        "avoid_all_but_essential_travel_to_parts"
+      ],
+      "advisory_level": 3,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Iraq. Includes safety and security, insurance, entry requirements and legal differences.",
+      "public_updated_at": "2026-12-22T09:44:04+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/iraq"
+    },
     {
       "name": "Thailand",
       "slug": "thailand",
@@ -39,19 +52,6 @@
       "summary": "FCDO travel advice for the Philippines. Includes safety and security, insurance, entry requirements and legal differences. ",
       "public_updated_at": "2026-12-21T16:40:34+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/philippines"
-    },
-    {
-      "name": "Iraq",
-      "slug": "iraq",
-      "alert_status_raw": [
-        "avoid_all_travel_to_parts",
-        "avoid_all_but_essential_travel_to_parts"
-      ],
-      "advisory_level": 3,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Iraq. Includes safety and security, insurance, entry requirements and legal differences.",
-      "public_updated_at": "2026-11-18T16:31:24+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/iraq"
     },
     {
       "name": "Spain",
