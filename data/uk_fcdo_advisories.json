@@ -3,9 +3,19 @@
   "source": "UK FCDO (gov.uk Content API)",
   "source_url": "https://www.gov.uk/foreign-travel-advice",
   "license": "Open Government Licence v3.0 (Crown copyright)",
-  "generated_at": "2026-12-23T15:10:53.417170+00:00",
+  "generated_at": "2026-12-23T15:34:53.313881+00:00",
   "count": 226,
   "data": [
+    {
+      "name": "Slovakia",
+      "slug": "slovakia",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Slovakia. Includes safety and security, insurance, entry requirements and legal differences.  ",
+      "public_updated_at": "2026-12-23T15:13:32+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/slovakia"
+    },
     {
       "name": "Uganda",
       "slug": "uganda",
@@ -282,16 +292,6 @@
       "summary": "FCDO travel advice for Austria. Includes safety and security, insurance, entry requirements and legal differences.",
       "public_updated_at": "2026-12-18T16:31:04+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/austria"
-    },
-    {
-      "name": "Slovakia",
-      "slug": "slovakia",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Slovakia. Includes safety and security, insurance, entry requirements and legal differences.  ",
-      "public_updated_at": "2026-12-18T16:30:28+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/slovakia"
     },
     {
       "name": "Romania",
