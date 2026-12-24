@@ -3,9 +3,21 @@
   "source": "UK FCDO (gov.uk Content API)",
   "source_url": "https://www.gov.uk/foreign-travel-advice",
   "license": "Open Government Licence v3.0 (Crown copyright)",
-  "generated_at": "2026-12-24T13:05:28.726155+00:00",
+  "generated_at": "2026-12-24T13:40:44.787377+00:00",
   "count": 226,
   "data": [
+    {
+      "name": "Somalia",
+      "slug": "somalia",
+      "alert_status_raw": [
+        "avoid_all_travel_to_parts"
+      ],
+      "advisory_level": 3,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Somalia. Includes safety and security, insurance, entry requirements and legal differences. ",
+      "public_updated_at": "2026-12-24T13:36:22+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/somalia"
+    },
     {
       "name": "Mozambique",
       "slug": "mozambique",
@@ -31,18 +43,6 @@
       "summary": "FCDO travel advice for Kenya. Includes safety and security, insurance, entry requirements and legal differences. ",
       "public_updated_at": "2026-11-06T17:00:48+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/kenya"
-    },
-    {
-      "name": "Somalia",
-      "slug": "somalia",
-      "alert_status_raw": [
-        "avoid_all_travel_to_parts"
-      ],
-      "advisory_level": 3,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Somalia. Includes safety and security, insurance, entry requirements and legal differences. ",
-      "public_updated_at": "2026-06-04T15:57:41+01:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/somalia"
     },
     {
       "name": "Ethiopia",
