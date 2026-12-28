@@ -3,9 +3,21 @@
   "source": "UK FCDO (gov.uk Content API)",
   "source_url": "https://www.gov.uk/foreign-travel-advice",
   "license": "Open Government Licence v3.0 (Crown copyright)",
-  "generated_at": "2026-12-28T10:04:57.864255+00:00",
+  "generated_at": "2026-12-28T10:35:04.401159+00:00",
   "count": 226,
   "data": [
+    {
+      "name": "Cuba",
+      "slug": "cuba",
+      "alert_status_raw": [
+        "avoid_all_but_essential_travel_to_whole_country"
+      ],
+      "advisory_level": 3,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Cuba. Includes safety and security, insurance, entry requirements and legal differences. ",
+      "public_updated_at": "2026-12-28T10:32:50+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/cuba"
+    },
     {
       "name": "Lebanon",
       "slug": "lebanon",
@@ -1938,18 +1950,6 @@
       "summary": "Latest FCDO travel advice for Costa Rica. Includes safety and security, insurance, entry requirements and legal differences. ",
       "public_updated_at": "2026-05-19T11:42:25+01:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/costa-rica"
-    },
-    {
-      "name": "Cuba",
-      "slug": "cuba",
-      "alert_status_raw": [
-        "avoid_all_but_essential_travel_to_whole_country"
-      ],
-      "advisory_level": 3,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Cuba. Includes safety and security, insurance, entry requirements and legal differences. ",
-      "public_updated_at": "2026-09-25T12:36:31+01:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/cuba"
     },
     {
       "name": "Curaçao",
