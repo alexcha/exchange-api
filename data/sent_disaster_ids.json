@@ -185,11 +185,6 @@
       "fingerprint": "81bb7fb2bcd6d744ee8f25d978824d6fa0756556cbcbcb943093f2c73e312c2d",
       "recorded_at": "2026-11-16T08:35:15Z"
     },
-    "WF1033735": {
-      "last_updated": "2026-11-14T00:00:00",
-      "fingerprint": "825a33368e21867b2e9773eb4dca67fc40f65e78b092283fe398e2c104edd202",
-      "recorded_at": "2026-11-14T16:35:26Z"
-    },
     "WF1033733": {
       "last_updated": "2026-11-16T00:00:00",
       "fingerprint": "4462bf789ffdefe81135492a7df34f36644f8db281f11e99e8eb240b3f8a91eb",
@@ -475,11 +470,6 @@
       "fingerprint": "c7bd67cf59be7d3bd927491ee26ee2afd871ba7047622a1e10c559e6465e2094",
       "recorded_at": "2026-11-22T12:35:00Z"
     },
-    "WF1033828": {
-      "last_updated": "2026-11-14T00:00:00",
-      "fingerprint": "2c632eb717bcdc8b4f993cd77ff99f118a5b669719863385389f2268cb9050be",
-      "recorded_at": "2026-11-14T16:35:26Z"
-    },
     "WF1033831": {
       "last_updated": "2026-11-15T00:00:00",
       "fingerprint": "5104a105ab04e416c3c5fde91138d1615c4c67deb05cbca124586f05c26a8248",
@@ -530,11 +520,6 @@
       "fingerprint": "8a7ebfcda96ba40856c060df89e9fc1d15d60f125f8e2ef1b8ef1dbdf66be50d",
       "recorded_at": "2026-11-16T21:05:38Z"
     },
-    "EQ1577356": {
-      "last_updated": "2026-11-14T16:04:21",
-      "fingerprint": "601962d2879ed0d8efab6b62074cba787a280ec602da1da23b27a45e86cace66",
-      "recorded_at": "2026-11-14T16:35:26Z"
-    },
     "WF1033847": {
       "last_updated": "2026-11-21T00:00:00",
       "fingerprint": "964b1f8aca724fd353ac2093e5e1340405a9c0fff41c5dcbb937a6316396a064",
@@ -549,11 +534,6 @@
       "last_updated": "2026-11-21T00:00:00",
       "fingerprint": "5a439421ed7c922415059392074b41f89725c5f24d36b4ffc559baafab315f94",
       "recorded_at": "2026-11-21T16:35:01Z"
-    },
-    "WF1033844": {
-      "last_updated": "2026-11-14T00:00:00",
-      "fingerprint": "15391b03e07dd8f4e8b2cad12903498db626431fb3a792841ed8e1a691d6b81d",
-      "recorded_at": "2026-11-14T16:35:26Z"
     },
     "WF1033843": {
       "last_updated": "2026-11-18T00:00:00",
@@ -8669,6 +8649,11 @@
       "last_updated": "2026-12-29T00:00:00",
       "fingerprint": "bdacc4543e8f6478954eec135962b6557f796e5d875e8ebe1db965688279f6fa",
       "recorded_at": "2026-12-29T16:34:59Z"
+    },
+    "EQ1585053": {
+      "last_updated": "2026-12-29T16:03:36",
+      "fingerprint": "b0221d9cb67124ca6fd5bd9e56a73018977ca76bc8b50b23d17c81e446998f0f",
+      "recorded_at": "2026-12-29T17:05:00Z"
     }
   }
 }
