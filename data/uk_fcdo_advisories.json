@@ -3,9 +3,21 @@
   "source": "UK FCDO (gov.uk Content API)",
   "source_url": "https://www.gov.uk/foreign-travel-advice",
   "license": "Open Government Licence v3.0 (Crown copyright)",
-  "generated_at": "2026-12-30T15:04:55.321383+00:00",
+  "generated_at": "2026-12-30T15:40:47.241732+00:00",
   "count": 226,
   "data": [
+    {
+      "name": "Cuba",
+      "slug": "cuba",
+      "alert_status_raw": [
+        "avoid_all_travel_to_whole_country"
+      ],
+      "advisory_level": 4,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Cuba. Includes safety and security, insurance, entry requirements and legal differences. ",
+      "public_updated_at": "2026-12-30T15:25:59+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/cuba"
+    },
     {
       "name": "Bangladesh",
       "slug": "bangladesh",
@@ -37,18 +49,6 @@
       "summary": "FCDO travel advice for Japan. Includes safety and security, insurance, entry requirements and legal differences.\r\n",
       "public_updated_at": "2026-12-29T11:03:48+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/japan"
-    },
-    {
-      "name": "Cuba",
-      "slug": "cuba",
-      "alert_status_raw": [
-        "avoid_all_travel_to_whole_country"
-      ],
-      "advisory_level": 4,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Cuba. Includes safety and security, insurance, entry requirements and legal differences. ",
-      "public_updated_at": "2026-12-28T22:15:09+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/cuba"
     },
     {
       "name": "Jordan",
