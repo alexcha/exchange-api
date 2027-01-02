@@ -3,9 +3,132 @@
   "source": "UK FCDO (gov.uk Content API)",
   "source_url": "https://www.gov.uk/foreign-travel-advice",
   "license": "Open Government Licence v3.0 (Crown copyright)",
-  "generated_at": "2027-01-02T01:04:47.748294+00:00",
+  "generated_at": "2027-01-02T01:34:42.759445+00:00",
   "count": 226,
   "data": [
+    {
+      "name": "Oman",
+      "slug": "oman",
+      "alert_status_raw": [],
+      "advisory_level": 1,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Oman. Includes safety and security, insurance, entry requirements and legal differences.",
+      "public_updated_at": "2027-01-02T01:30:26+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/oman"
+    },
+    {
+      "name": "Saudi Arabia",
+      "slug": "saudi-arabia",
+      "alert_status_raw": [
+        "avoid_all_travel_to_parts",
+        "avoid_all_but_essential_travel_to_whole_country"
+      ],
+      "advisory_level": 3,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Saudi Arabia. Includes safety and security, insurance, entry requirements and legal differences.  ",
+      "public_updated_at": "2027-01-02T01:29:00+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
+    },
+    {
+      "name": "Lebanon",
+      "slug": "lebanon",
+      "alert_status_raw": [
+        "avoid_all_travel_to_parts",
+        "avoid_all_but_essential_travel_to_whole_country"
+      ],
+      "advisory_level": 3,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Lebanon. Includes safety and security, insurance, entry requirements and legal differences.  ",
+      "public_updated_at": "2027-01-02T01:26:51+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/lebanon"
+    },
+    {
+      "name": "Jordan",
+      "slug": "jordan",
+      "alert_status_raw": [
+        "avoid_all_travel_to_parts",
+        "avoid_all_but_essential_travel_to_whole_country"
+      ],
+      "advisory_level": 3,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Jordan. Includes safety and security, insurance, entry requirements and legal differences.",
+      "public_updated_at": "2027-01-02T01:24:54+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/jordan"
+    },
+    {
+      "name": "Palestine",
+      "slug": "palestine",
+      "alert_status_raw": [
+        "avoid_all_travel_to_parts",
+        "avoid_all_but_essential_travel_to_whole_country"
+      ],
+      "advisory_level": 3,
+      "risk_score": null,
+      "summary": "",
+      "public_updated_at": "2027-01-02T01:24:49+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/palestine"
+    },
+    {
+      "name": "Qatar",
+      "slug": "qatar",
+      "alert_status_raw": [
+        "avoid_all_but_essential_travel_to_whole_country"
+      ],
+      "advisory_level": 3,
+      "risk_score": null,
+      "summary": "Latest FCDO travel advice for Qatar. Includes safety and security, insurance, entry requirements and legal differences.",
+      "public_updated_at": "2027-01-02T01:23:19+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/qatar"
+    },
+    {
+      "name": "Israel",
+      "slug": "israel",
+      "alert_status_raw": [
+        "avoid_all_travel_to_parts",
+        "avoid_all_but_essential_travel_to_whole_country"
+      ],
+      "advisory_level": 3,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Israel and Palestine. Includes safety and security, insurance, entry requirements and legal differences (Warnings and Insurance). ",
+      "public_updated_at": "2027-01-02T01:22:49+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/israel"
+    },
+    {
+      "name": "Bahrain",
+      "slug": "bahrain",
+      "alert_status_raw": [
+        "avoid_all_but_essential_travel_to_whole_country"
+      ],
+      "advisory_level": 3,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Bahrain. Includes safety and security, insurance, entry requirements and legal differences. \r\n",
+      "public_updated_at": "2027-01-02T01:21:45+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/bahrain"
+    },
+    {
+      "name": "Kuwait",
+      "slug": "kuwait",
+      "alert_status_raw": [
+        "avoid_all_but_essential_travel_to_whole_country"
+      ],
+      "advisory_level": 3,
+      "risk_score": null,
+      "summary": "FCDO travel advice for Kuwait. Includes safety and security, insurance, entry requirements and legal differences. ",
+      "public_updated_at": "2027-01-02T01:20:13+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/kuwait"
+    },
+    {
+      "name": "United Arab Emirates",
+      "slug": "united-arab-emirates",
+      "alert_status_raw": [
+        "avoid_all_but_essential_travel_to_whole_country"
+      ],
+      "advisory_level": 3,
+      "risk_score": null,
+      "summary": "FCDO travel advice for United Arab Emirates. Includes safety and security, insurance, entry requirements and legal differences.  ",
+      "public_updated_at": "2027-01-02T01:19:05+00:00",
+      "web_url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates"
+    },
     {
       "name": "Syria",
       "slug": "syria",
@@ -44,81 +167,6 @@
       "web_url": "https://www.gov.uk/foreign-travel-advice/yemen"
     },
     {
-      "name": "Palestine",
-      "slug": "palestine",
-      "alert_status_raw": [
-        "avoid_all_travel_to_parts",
-        "avoid_all_but_essential_travel_to_whole_country"
-      ],
-      "advisory_level": 3,
-      "risk_score": null,
-      "summary": "",
-      "public_updated_at": "2027-01-01T23:15:03+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/palestine"
-    },
-    {
-      "name": "Israel",
-      "slug": "israel",
-      "alert_status_raw": [
-        "avoid_all_travel_to_parts",
-        "avoid_all_but_essential_travel_to_whole_country"
-      ],
-      "advisory_level": 3,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Israel and Palestine. Includes safety and security, insurance, entry requirements and legal differences (Warnings and Insurance). ",
-      "public_updated_at": "2027-01-01T23:14:42+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/israel"
-    },
-    {
-      "name": "Jordan",
-      "slug": "jordan",
-      "alert_status_raw": [
-        "avoid_all_travel_to_parts",
-        "avoid_all_but_essential_travel_to_whole_country"
-      ],
-      "advisory_level": 3,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Jordan. Includes safety and security, insurance, entry requirements and legal differences.",
-      "public_updated_at": "2027-01-01T23:14:15+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/jordan"
-    },
-    {
-      "name": "Qatar",
-      "slug": "qatar",
-      "alert_status_raw": [
-        "avoid_all_but_essential_travel_to_whole_country"
-      ],
-      "advisory_level": 3,
-      "risk_score": null,
-      "summary": "Latest FCDO travel advice for Qatar. Includes safety and security, insurance, entry requirements and legal differences.",
-      "public_updated_at": "2027-01-01T23:13:47+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/qatar"
-    },
-    {
-      "name": "Bahrain",
-      "slug": "bahrain",
-      "alert_status_raw": [
-        "avoid_all_but_essential_travel_to_whole_country"
-      ],
-      "advisory_level": 3,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Bahrain. Includes safety and security, insurance, entry requirements and legal differences. \r\n",
-      "public_updated_at": "2027-01-01T23:13:25+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/bahrain"
-    },
-    {
-      "name": "Kuwait",
-      "slug": "kuwait",
-      "alert_status_raw": [
-        "avoid_all_but_essential_travel_to_whole_country"
-      ],
-      "advisory_level": 3,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Kuwait. Includes safety and security, insurance, entry requirements and legal differences. ",
-      "public_updated_at": "2027-01-01T23:12:55+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/kuwait"
-    },
-    {
       "name": "Cyprus",
       "slug": "cyprus",
       "alert_status_raw": [],
@@ -141,18 +189,6 @@
       "web_url": "https://www.gov.uk/foreign-travel-advice/turkey"
     },
     {
-      "name": "United Arab Emirates",
-      "slug": "united-arab-emirates",
-      "alert_status_raw": [
-        "avoid_all_but_essential_travel_to_whole_country"
-      ],
-      "advisory_level": 3,
-      "risk_score": null,
-      "summary": "FCDO travel advice for United Arab Emirates. Includes safety and security, insurance, entry requirements and legal differences.  ",
-      "public_updated_at": "2027-01-01T23:11:14+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates"
-    },
-    {
       "name": "Egypt",
       "slug": "egypt",
       "alert_status_raw": [
@@ -164,42 +200,6 @@
       "summary": "FCDO travel advice for Egypt. Includes safety and security, insurance, entry requirements and legal differences.  ",
       "public_updated_at": "2027-01-01T23:10:59+00:00",
       "web_url": "https://www.gov.uk/foreign-travel-advice/egypt"
-    },
-    {
-      "name": "Oman",
-      "slug": "oman",
-      "alert_status_raw": [],
-      "advisory_level": 1,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Oman. Includes safety and security, insurance, entry requirements and legal differences.",
-      "public_updated_at": "2027-01-01T23:10:32+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/oman"
-    },
-    {
-      "name": "Saudi Arabia",
-      "slug": "saudi-arabia",
-      "alert_status_raw": [
-        "avoid_all_travel_to_parts",
-        "avoid_all_but_essential_travel_to_whole_country"
-      ],
-      "advisory_level": 3,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Saudi Arabia. Includes safety and security, insurance, entry requirements and legal differences.  ",
-      "public_updated_at": "2027-01-01T23:10:09+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
-    },
-    {
-      "name": "Lebanon",
-      "slug": "lebanon",
-      "alert_status_raw": [
-        "avoid_all_travel_to_parts",
-        "avoid_all_but_essential_travel_to_whole_country"
-      ],
-      "advisory_level": 3,
-      "risk_score": null,
-      "summary": "FCDO travel advice for Lebanon. Includes safety and security, insurance, entry requirements and legal differences.  ",
-      "public_updated_at": "2027-01-01T23:09:43+00:00",
-      "web_url": "https://www.gov.uk/foreign-travel-advice/lebanon"
     },
     {
       "name": "Iran",
